@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISO 13485 — Medical Device Quality Management | RS Consultancy</title>
+  <meta name="description" content="ISO 13485 medical device QMS implementation for FDA and CE compliance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="service-page.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+      <div class="preloader-inner">
+          <div style="display: flex; flex-direction: column; align-items: center;">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none" style="margin-bottom: 20px; animation: preloaderPulse 2s ease-in-out infinite;">
+                  <path d="M15 55 L40 20 L65 55" stroke="#1A1A1A" stroke-width="4" fill="none" stroke-linejoin="round"/>
+                  <path d="M28 65 L40 45 L52 65" fill="#FF4F38" />
+              </svg>
+              <div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 6px; color: #1A1A1A; margin-bottom: 30px;">
+                  RS <span style="color: #FF4F38;">CONSULTANCY</span>
+              </div>
+          </div>
+          <div class="preloader-bar">
+              <div class="preloader-bar-fill" id="preloaderFill"></div>
+          </div>
+          <div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 500; color: #555; letter-spacing: 2px;">
+              <span class="preloader-count" id="preloaderCount" style="font-variant-numeric: tabular-nums;">0</span>%
+          </div>
+      </div>
+  </div>
+    <!-- Navigation -->
+  <nav class="sp-nav" id="navbar">
+      <div class="nav-inner">
+          <a href="../../new home/index.html" class="nav-logo">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                  <path d="M8 24 L18 10 L28 24" stroke="#1A1A1A" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+                  <path d="M13 28 L18 20 L23 28" fill="#FF4F38" />
+              </svg>
+              <span class="nav-logo-text">RS CONSULTANCY</span>
+          </a>
+          <div class="sp-nav-links">
+              <a href="../../new home/index.html" class="sp-nav-link"><span>HOME</span></a>
+              <div class="nav-item has-dropdown">
+                  <a href="../../new about 4/index.html" class="sp-nav-link"><span>ABOUT</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../../new about 4/index.html#story" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 3h4a2 2 0 012 2v7a1.5 1.5 0 00-1.5-1.5H2z" stroke="currentColor" stroke-width="1.2"/><path d="M12 3H8a2 2 0 00-2 2v7a1.5 1.5 0 011.5-1.5H12z" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Our Story</span>
+                          </a>
+                          <a href="../../new about 4/index.html#leadership" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="3" stroke="currentColor" stroke-width="1.2"/><path d="M2 13c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Leadership</span>
+                          </a>
+                          <a href="../../new about 4/index.html#values" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Core Values</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../../new about 4/index.html" class="nav-dropdown-cta">
+                              <span>View Full About Page</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <div class="nav-item has-dropdown">
+                  <a href="../index.html" class="sp-nav-link active"><span>SERVICES</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../index.html#cat-iso" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M5 7l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+                              <span>ISO Certifications</span>
+                          </a>
+                          <a href="../index.html#cat-maritime" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 11l1.5-1.5h9L13 11M2.5 9.5V4l2.5-2.5h4L11.5 4v5.5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Maritime Services</span>
+                          </a>
+                          <a href="../index.html#cat-safety" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L12 3.5V7c0 3-2.5 5-5 5.5C4.5 12 2 10 2 7V3.5L7 1z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Safety & Compliance</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../index.html" class="nav-dropdown-cta">
+                              <span>View All 21 Services</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <a href="../../new home/index.html#industries" class="sp-nav-link"><span>INDUSTRIES</span></a>
+              <a href="../../new home/index.html#contact" class="sp-nav-link"><span>CONTACT</span></a>
+          </div>
+          <div class="nav-right">
+              <a href="../../new home/index.html#contact" class="nav-cta-btn">GET A CONSULTATION</a>
+              <button class="nav-menu-btn" id="menuBtn">
+                  <div class="menu-icon"><span></span><span></span><span></span></div>
+              </button>
+          </div>
+      </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-inner">
+          <a href="../../new home/index.html" class="mobile-menu-link" data-index="00">HOME</a>
+          <a href="../../new about 4/index.html" class="mobile-menu-link" data-index="01">ABOUT</a>
+          <a href="../index.html" class="mobile-menu-link" data-index="02">SERVICES</a>
+          <a href="../../new home/index.html#industries" class="mobile-menu-link" data-index="03">INDUSTRIES</a>
+          <a href="../../new home/index.html#contact" class="mobile-menu-link" data-index="04">CONTACT</a>
+      </div>
+  </div>
+
+  <section class="sp-hero" style="--service-accent:#E8503A; --service-accent-bg:rgba(232,80,58,0.08); --service-accent-bg-hover:rgba(232,80,58,0.15);">
+    <div class="sp-hero-inner">
+      <div>
+        <div class="sp-breadcrumb">
+          <a href="../index.html">Home</a><span class="sep">/</span>
+          <a href="../index.html#services">Services</a><span class="sep">/</span>
+          <span class="current">ISO 13485</span>
+        </div>
+        <div class="sp-hero-badge">ISO Certification — 005</div>
+        <h1 class="sp-hero-title">ISO 13485</h1>
+        <div class="sp-hero-subtitle">Medical Device Quality Management — Safety, Efficacy, Compliance</div>
+        <p class="sp-hero-desc">ISO 13485 specifies requirements for a quality management system where an organization needs to demonstrate its ability to provide medical devices and related services that consistently meet customer and applicable regulatory requirements. RS Consultancy helps manufacturers achieve compliance with FDA, CE marking, and global regulatory bodies.</p>
+        <div class="sp-hero-actions">
+          <a href="#contact" class="sp-btn-primary"><span>Get Started</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="#deliverables" class="sp-btn-outline">View Deliverables</a>
+        </div>
+      </div>
+      <div class="sp-hero-sidebar">
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">FDA</div><div class="sp-hero-stat-label">Compliance Ready</div><div class="sp-hero-stat-desc">Ensure your QMS meets FDA 21 CFR Part 820 requirements.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">CE</div><div class="sp-hero-stat-label">EU Market Access</div><div class="sp-hero-stat-desc">Technical file preparation for CE marking under MDR 2017/745.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">6-10 Mo</div><div class="sp-hero-stat-label">Implementation</div><div class="sp-hero-stat-desc">Complete QMS tailored to your device classification.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Overview</div>
+    <h2 class="sp-section-title">What is ISO 13485?</h2>
+    <div class="sp-overview-grid">
+      <div class="sp-overview-text">
+        <p>ISO 13485:2016 is a quality management system standard specifically designed for the medical device industry. Unlike ISO 9001, it focuses on regulatory compliance and product safety rather than customer satisfaction. It covers the entire product lifecycle from design through servicing.</p>
+        <p>The standard requires robust design controls, risk management per ISO 14971, production validation, sterility assurance, post-market surveillance, CAPA systems, and complaint handling. Documented evidence of regulatory compliance across all markets is required.</p>
+        <p>RS Consultancy helps medical device companies navigate the complex regulatory landscape — from Class I self-declaration to Class III notified body involvement. We prepare technical files, design history files, risk management files, and regulatory submissions.</p>
+      </div>
+      <div class="sp-overview-sidebar">
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>Design Controls</h4><p>Complete design and development controls with design history files.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div><h4>Risk Management</h4><p>Comprehensive risk management per ISO 14971 throughout the product lifecycle.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><div><h4>Regulatory Compliance</h4><p>Ensuring compliance across all target markets and regulatory bodies.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Our Approach</div>
+      <h2 class="sp-section-title">Key Features of Our Implementation</h2>
+      <div class="sp-features-grid">
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">01</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Design Control Implementation</h3><p class="sp-feature-desc">Establishing robust design and development processes including design planning, inputs, outputs, verification, validation, transfer, and design history file management per FDA Design Control guidance.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">02</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Risk Management (ISO 14971)</h3><p class="sp-feature-desc">Comprehensive risk management throughout the product lifecycle including risk analysis, risk evaluation, risk control, residual risk evaluation, and post-production monitoring. Complete risk management files.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">03</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Production Process Validation</h3><p class="sp-feature-desc">IQ/OQ/PQ validation of manufacturing processes including sterilization, welding, software, and other special processes that cannot be verified by subsequent inspection.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">04</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Post-Market Surveillance</h3><p class="sp-feature-desc">Systems for collecting and analyzing post-market data including complaint handling, adverse event reporting, CAPA, and periodic safety update reports.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">05</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Regulatory Submission Support</h3><p class="sp-feature-desc">Technical file and design dossier preparation for CE marking, 510(k) submissions for FDA, and regulatory submissions for other global markets.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">06</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Clinical Evaluation Support</h3><p class="sp-feature-desc">Clinical evaluation report preparation, literature reviews, clinical investigation planning, and PMCF plan development.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark" id="deliverables">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Deliverables</div>
+      <h2 class="sp-section-title">What You Receive</h2>
+      <div class="sp-deliverables">
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Quality Manual</strong> — ISO 13485-compliant QMS documentation covering all regulatory requirements</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Design History Files</strong> — Complete DHF for each device including inputs, outputs, verification, and validation</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Risk Management Files</strong> — ISO 14971-compliant risk analysis, evaluation, and control documentation</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Technical Files</strong> — EU MDR-compliant technical documentation for CE marking</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Process Validation Protocols</strong> — IQ/OQ/PQ for all special and critical manufacturing processes</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>CAPA System</strong> — Corrective and preventive action procedures with effectiveness verification</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Post-Market Surveillance Plan</strong> — PMSP including complaint handling, vigilance reporting, and PMCF</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Supplier Management Program</strong> — Supplier qualification, audit program, and incoming inspection procedures</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Benefits</div>
+    <h2 class="sp-section-title">Why This Matters for Your Business</h2>
+    <div class="sp-benefits-grid">
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Global Market Access</h3><p class="sp-benefit-desc">CE marking and FDA compliance open access to the world's largest medical device markets.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Patient Safety</h3><p class="sp-benefit-desc">Systematic risk management and design controls ensure safe, effective medical devices.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Regulatory Compliance</h3><p class="sp-benefit-desc">Meet requirements of FDA, EU MDR, TGA, Health Canada, and other global regulators.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Competitive Edge</h3><p class="sp-benefit-desc">ISO 13485 certification differentiates you in a highly regulated market.</p></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Industries We Serve</div>
+      <h2 class="sp-section-title">Applicable Industries</h2>
+      <div class="sp-industries-grid">
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Medical Devices</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> In-Vitro Diagnostics</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Surgical Instruments</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Implantable Devices</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Dental Equipment</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Diagnostic Equipment</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Pharmaceutical</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Healthcare IT</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Implementation Process</div>
+      <h2 class="sp-section-title">Our Methodology</h2>
+      <div class="sp-process-steps">
+        <div class="sp-process-card"><div class="sp-process-num">01</div><h3 class="sp-process-title">Regulatory Assessment</h3><p class="sp-process-desc">Identify applicable regulations, device classification, and conformity assessment pathway.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">02</div><h3 class="sp-process-title">QMS Development</h3><p class="sp-process-desc">Build ISO 13485 QMS with design controls, risk management, and production validation.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">03</div><h3 class="sp-process-title">Technical Documentation</h3><p class="sp-process-desc">Prepare technical files, DHFs, risk management files, and regulatory submissions.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">04</div><h3 class="sp-process-title">Implementation and Training</h3><p class="sp-process-desc">Deploy the QMS with staff training on design controls, CAPA, and regulatory requirements.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">05</div><h3 class="sp-process-title">Certification and Submission</h3><p class="sp-process-desc">ISO 13485 certification audit support and regulatory submission filing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">FAQ</div>
+    <h2 class="sp-section-title">Frequently Asked Questions</h2>
+    <div class="sp-faq-list">
+      <div class="sp-faq-item"><div class="sp-faq-question">What is the difference between ISO 13485 and ISO 9001?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">ISO 13485 focuses on regulatory compliance and product safety for medical devices. ISO 9001 focuses on customer satisfaction and continual improvement. ISO 13485 has specific requirements for design controls, risk management, and traceability not found in ISO 9001.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">Do I need ISO 13485 for CE marking?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">ISO 13485 certification demonstrates a compliant QMS and is strongly recommended (and often expected) for CE marking under the EU MDR. Notified Bodies typically assess the QMS as part of the conformity assessment.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">What is a design history file?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">A DHF is a compilation of records describing the design history of a finished device. It includes design inputs, outputs, reviews, verification, validation, and transfer documentation.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">How does risk management integrate with ISO 13485?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">ISO 13485 requires risk management throughout the product lifecycle. ISO 14971 is the harmonized standard for risk management of medical devices, covering hazard identification, risk estimation, risk evaluation, and risk control.</div></div></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Related Services</div>
+      <h2 class="sp-section-title">You May Also Be Interested In</h2>
+      <div class="sp-related-grid">
+        <a href="ce-marking.html" class="sp-related-card"><div class="sp-related-card-label">Compliance</div><h3 class="sp-related-card-title">CE Marking</h3><p class="sp-related-card-desc">EU market access through conformity assessment and technical file preparation.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="iso-9001.html" class="sp-related-card"><div class="sp-related-card-label">ISO</div><h3 class="sp-related-card-title">ISO 9001 QMS</h3><p class="sp-related-card-desc">Foundation quality management system for all organizations.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="who-gmp.html" class="sp-related-card"><div class="sp-related-card-label">Pharma</div><h3 class="sp-related-card-title">WHO GMP</h3><p class="sp-related-card-desc">Good manufacturing practices for pharmaceutical and device manufacturers.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-cta" id="contact">
+    <div class="sp-cta-inner reveal">
+      <h2 class="sp-cta-title">Ready for <span>Medical Device</span> Certification?</h2>
+      <p class="sp-cta-desc">Let RS Consultancy guide your organization through a seamless implementation. Contact us today for a free initial consultation.</p>
+      <div class="sp-cta-actions">
+        <a href="#" class="sp-btn-primary"><span>Request a Consultation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="../index.html#services" class="sp-btn-outline">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="sp-footer">
+    <div class="sp-footer-top">
+      <div><div class="sp-footer-brand-text">RS<span>.</span>Consultancy</div><p class="sp-footer-brand-desc">Your trusted partner for ISO certifications, maritime compliance, safety standards, and digital transformation.</p></div>
+      <div><div class="sp-footer-col-title">Services</div><div class="sp-footer-col-links"><a href="../index.html#cat-iso">ISO</a><a href="../index.html#cat-maritime">Maritime</a><a href="../index.html#cat-safety">Safety</a><a href="../index.html#cat-tech">Technology</a></div></div>
+      <div><div class="sp-footer-col-title">Company</div><div class="sp-footer-col-links"><a href="#">About</a><a href="#">Case Studies</a><a href="#">Careers</a></div></div>
+      <div><div class="sp-footer-col-title">Connect</div><div class="sp-footer-col-links"><a href="#">info@rsconsultancy.com</a><a href="#">+91-XXXX-XXXXXX</a></div></div>
+    </div>
+    <div class="sp-footer-bottom"><div class="sp-footer-copy">&copy; 2026 RS Consultancy. All rights reserved.</div></div>
+  </footer>
+  <button class="sp-back-to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script src="service-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RS Consultancy — 25+ years of maritime and industrial consulting excellence. 500+ projects delivered across 40+ countries with 100% on-time delivery.">
+    <title>RS Consultancy | Global Maritime & Industrial Consulting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scroll Companion Boat -->
+    <div id="scrollCompanion" class="scroll-companion">
+        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+            <polygon points="10,50 90,50 70,80 30,80" fill="#1A1A1A"/>
+            <polygon points="50,10 50,50 20,50" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round"/>
+            <polygon points="50,20 80,50 50,50" fill="none" stroke="#FF4F38" stroke-width="6" stroke-linejoin="round"/>
+            <!-- Wake -->
+            <path d="M 30,85 Q 50,95 70,85" stroke="#D0D0D0" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+    </div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo" style="display: flex; flex-direction: column; align-items: center;">
+                <svg width="80" height="80" viewBox="0 0 80 80" fill="none" style="margin-bottom: 20px; animation: preloaderPulse 2s ease-in-out infinite;">
+                    <path d="M15 55 L40 20 L65 55" stroke="#1A1A1A" stroke-width="4" fill="none" stroke-linejoin="round"/>
+                    <path d="M28 65 L40 45 L52 65" fill="#FF4F38" />
+                </svg>
+                <div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 6px; color: #1A1A1A; margin-bottom: 30px;">
+                    RS <span style="color: #FF4F38;">CONSULTANCY</span>
+                </div>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill" id="preloaderFill"></div>
+            </div>
+            <div class="preloader-text">
+                <span class="preloader-count" id="preloaderCount">0</span>
+                <span class="preloader-percent">%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" class="logo-svg">
+                    <path d="M8 24 L18 10 L28 24" stroke="#1A1A1A" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+                    <path d="M13 28 L18 20 L23 28" fill="#FF4F38" />
+                </svg>
+                <span class="nav-logo-text">RS CONSULTANCY</span>
+            </a>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">
+                    <span class="nav-link-text">HOME</span>
+                </a>
+                <div class="nav-item has-dropdown">
+                    <a href="#about" class="nav-link">
+                        <span class="nav-link-text">ABOUT</span>
+                        <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </a>
+                    <div class="nav-dropdown">
+                        <div class="nav-dropdown-inner">
+                            <a href="../new about 4/index.html#story" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 3h4a2 2 0 012 2v7a1.5 1.5 0 00-1.5-1.5H2z" stroke="currentColor" stroke-width="1.2"/><path d="M12 3H8a2 2 0 00-2 2v7a1.5 1.5 0 011.5-1.5H12z" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                                <span>Our Story</span>
+                            </a>
+                            <a href="../new about 4/index.html#leadership" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="3" stroke="currentColor" stroke-width="1.2"/><path d="M2 13c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                                <span>Leadership</span>
+                            </a>
+                            <a href="../new about 4/index.html#values" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                                <span>Core Values</span>
+                            </a>
+                            <a href="../new about 4/index.html#expertise" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2" y="2" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.2"/><path d="M5 7l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+                                <span>Expertise</span>
+                            </a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="../new about 4/index.html" class="nav-dropdown-cta">
+                                <span>View Full About Page</span>
+                                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-item has-dropdown">
+                    <a href="#services" class="nav-link">
+                        <span class="nav-link-text">SERVICES</span>
+                        <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </a>
+                    <div class="nav-dropdown">
+                        <div class="nav-dropdown-inner">
+                            <a href="../NEW SERVICES/index.html#cat-iso" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M5 7l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+                                <span>ISO Certifications</span>
+                            </a>
+                            <a href="../NEW SERVICES/index.html#cat-maritime" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 11l1.5-1.5h9L13 11M2.5 9.5V4l2.5-2.5h4L11.5 4v5.5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                                <span>Maritime Services</span>
+                            </a>
+                            <a href="../NEW SERVICES/index.html#cat-safety" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L12 3.5V7c0 3-2.5 5-5 5.5C4.5 12 2 10 2 7V3.5L7 1z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                                <span>Safety & Compliance</span>
+                            </a>
+                            <a href="../NEW SERVICES/index.html#cat-tech" class="nav-dropdown-link">
+                                <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2" y="2" width="10" height="7" rx="1" stroke="currentColor" stroke-width="1.2"/><line x1="5" y1="12" x2="9" y2="12" stroke="currentColor" stroke-width="1.2"/><line x1="7" y1="9" x2="7" y2="12" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                                <span>Technology</span>
+                            </a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="../NEW SERVICES/index.html" class="nav-dropdown-cta">
+                                <span>View All 21 Services</span>
+                                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="#industries" class="nav-link">
+                    <span class="nav-link-text">INDUSTRIES</span>
+                </a>
+                <a href="#stats" class="nav-link">
+                    <span class="nav-link-text">IMPACT</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <span class="nav-link-text">CONTACT</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <a href="#contact" class="nav-cta-btn">GET A CONSULTATION</a>
+                <button class="nav-menu-btn" id="menuBtn">
+                    <div class="menu-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#hero" class="mobile-menu-link" data-index="00">HOME</a>
+            <a href="#about" class="mobile-menu-link" data-index="01">ABOUT</a>
+            <div class="mobile-submenu">
+                <a href="../new about 4/index.html" class="mobile-submenu-link">→ Full About Page</a>
+            </div>
+            <a href="#services" class="mobile-menu-link" data-index="02">SERVICES</a>
+            <div class="mobile-submenu">
+                <a href="../NEW SERVICES/index.html" class="mobile-submenu-link">→ All 21 Services</a>
+            </div>
+            <a href="#industries" class="mobile-menu-link" data-index="03">INDUSTRIES</a>
+            <a href="#stats" class="mobile-menu-link" data-index="04">IMPACT</a>
+            <a href="#contact" class="mobile-menu-link" data-index="05">CONTACT</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-inner">
+            <svg id="heroThreadSvg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;">
+                <path id="heroThreadPath" fill="none" stroke="#FF4F38" stroke-width="1.5" stroke-dasharray="6 6" d="" opacity="0.6"/>
+            </svg>
+            <div class="hero-top-bar">
+                <div class="hero-top-left">
+                    <span class="hero-label-tag">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" fill="#FF4F38"/></svg>
+                        EST. 1999
+                    </span>
+                    <span class="hero-label-tag">GLOBAL MARITIME CONSULTANCY</span>
+                </div>
+                <div class="hero-top-right">
+                    <span class="hero-live-badge">
+                        <span class="live-dot"></span>
+                        SERVING 40+ COUNTRIES
+                    </span>
+                </div>
+            </div>
+
+            <div class="hero-main">
+                <div class="hero-title-block">
+                    <h1 class="hero-title">
+                        <div class="hero-title-line" data-reveal>
+                            <span class="hero-title-word hero-title-filled">RS</span>
+                        </div>
+                        <div class="hero-title-line" data-reveal>
+                            <span class="hero-title-word hero-title-gradient">Consult</span><span class="hero-title-word hero-title-stroke">ancy</span>
+                        </div>
+                    </h1>
+                    <div class="hero-title-decoration">
+                        <div class="deco-line"></div>
+                        <div class="deco-dot"></div>
+                        <div class="deco-line deco-line-short"></div>
+                    </div>
+                    
+                    <div class="hero-client-perspective" data-reveal>
+                        <span class="hero-perspective-title">WHAT OUR CLIENTS WANT</span>
+                        <p class="hero-perspective-quote">"Certainty in compliance, delivered exactly on time, with zero disruption to daily operations. That is the standard we guarantee for every single project."</p>
+                    </div>
+                    
+                    <div class="hero-interactive-boat-container" data-reveal>
+                        <div class="interactive-boat-pivot" id="interactiveBoat">
+                            <div class="interactive-boat-floater">
+                                <!-- Back Sail -->
+                                <div class="boat-part boat-sail-back">
+                                    <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+                                        <polygon points="80,0 80,100 0,100" fill="transparent" stroke="#1A1A1A" stroke-width="2" />
+                                    </svg>
+                                </div>
+                                <!-- Main Mast -->
+                                <div class="boat-part boat-mast"></div>
+                                <!-- Front Sail -->
+                                <div class="boat-part boat-sail-front">
+                                    <svg width="100" height="90" viewBox="0 0 100 90" fill="none">
+                                        <polygon points="0,0 100,90 0,90" fill="transparent" stroke="#FF4F38" stroke-width="3" />
+                                    </svg>
+                                </div>
+                                <!-- Hull -->
+                                <div class="boat-part boat-hull">
+                                    <svg width="200" height="40" viewBox="0 0 200 40" fill="none">
+                                        <polygon points="0,0 200,0 160,40 40,40" fill="#1A1A1A" />
+                                        <polygon points="0,0 200,0 100,15" fill="#FF4F38" />
+                                    </svg>
+                                </div>
+                                <!-- Water/Shadow base -->
+                                <div class="boat-part boat-shadow">
+                                    <svg width="200" height="20" viewBox="0 0 200 20" fill="none">
+                                        <ellipse cx="100" cy="10" rx="90" ry="8" fill="rgba(0,0,0,0.06)" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="hero-info-column">
+                    <div class="hero-info-card">
+                        <div class="hero-info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4L28 10V22L16 28L4 22V10L16 4Z" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M12 16L15 19L21 13" stroke="#FF4F38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="hero-info-stat">100%</span>
+                        <span class="hero-info-label">On-Time Delivery Record</span>
+                    </div>
+                    <div class="hero-info-card">
+                        <div class="hero-info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="12" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M16 8V16L22 22" stroke="#FF4F38" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="hero-info-stat">25+</span>
+                        <span class="hero-info-label">Years of Operations</span>
+                    </div>
+                    <div class="hero-info-card">
+                        <div class="hero-info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <rect x="4" y="6" width="24" height="20" rx="2" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M10 26V18M16 26V12M22 26V16" stroke="#FF4F38" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="hero-info-stat">500+</span>
+                        <span class="hero-info-label">Projects Delivered</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bottom-section">
+                <div class="hero-desc-block">
+                    <p class="hero-desc-text">
+                        Full-spectrum compliance consulting — from maritime ISM & ISPS to ISO certification across 21 service verticals. CEO-led engagement with maritime DNA and a digital-first approach serving both maritime and non-maritime sectors globally.
+                    </p>
+                    <div class="hero-cta-row">
+                        <a href="#contact" class="btn-primary">
+                            <span class="btn-text">Start Your Consultation</span>
+                            <span class="btn-icon">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M4 14L14 4M14 4H6M14 4V12" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="#services" class="btn-outline">
+                            <span class="btn-text">Explore Services</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-visual-inner">
+                        <div class="hero-image-accent"></div>
+                        <div class="hero-photo-frame">
+                            <img src="assets/ship-bow.png" alt="Cargo ship bow at sea" class="hero-photo" loading="eager" />
+                            <div class="hero-photo-overlay">
+                                <span class="hero-photo-tag">MARITIME EXCELLENCE</span>
+                            </div>
+                            <div class="hero-photo-badge">
+                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" fill="#FF4F38"/></svg>
+                                <span>ISO CERTIFIED</span>
+                            </div>
+                        </div>
+                        <div class="hero-visual-secondary">
+                            <img src="assets/tanker-aerial.png" alt="Tanker aerial view" loading="eager" />
+                            <span class="hero-visual-secondary-label">Global Fleet</span>
+                        </div>
+                        <div class="hero-vertical-text">MARITIME CONSULTING & CERTIFICATION 2025</div>
+                    </div>
+                </div>
+                <div class="hero-scroll-cta">
+                    <a href="#about" class="scroll-btn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 4V16M10 16L16 10M10 16L4 10" stroke="#1A1A1A" stroke-width="1.5"/>
+                        </svg>
+                        <span>SCROLL TO EXPLORE</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content" id="marquee1">
+                <span class="marquee-item">25+ YEARS OF EXCELLENCE</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">500+ PROJECTS DELIVERED</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">40+ COUNTRIES SERVED</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">100% ON-TIME DELIVERY</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">21 SERVICE VERTICALS</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">5 CONTINENTS</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">CEO-LED ENGAGEMENT</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">DIGITAL-FIRST APPROACH</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <!-- Duplicate -->
+                <span class="marquee-item">25+ YEARS OF EXCELLENCE</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">500+ PROJECTS DELIVERED</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">40+ COUNTRIES SERVED</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">100% ON-TIME DELIVERY</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">21 SERVICE VERTICALS</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">5 CONTINENTS</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">CEO-LED ENGAGEMENT</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+                <span class="marquee-item">DIGITAL-FIRST APPROACH</span>
+                <span class="marquee-divider"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 8L8 14L2 8L8 2Z" fill="#FF4F38"/></svg></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maritime Bento Grid Showcase -->
+    <section class="bento-showcase">
+        <div class="bento-grid">
+            <div class="bento-item bento-item--a">
+                <img src="assets/ship-aerial.png" alt="Aerial view of cargo ship" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">VESSEL OPERATIONS</span>
+                    <span class="bento-desc">Fleet management across 40+ countries</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--b">
+                <img src="assets/bridge-controls.png" alt="Ship bridge controls" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">BRIDGE NAVIGATION</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--c">
+                <img src="assets/container-yard.png" alt="Container yard" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">CONTAINER LOGISTICS</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--d">
+                <img src="assets/port-cranes.png" alt="Port operations" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">PORT OPERATIONS</span>
+                    <span class="bento-desc">Global logistics & cargo management</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--e">
+                <img src="assets/ship-deck.png" alt="Ship deck" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">DECK OPERATIONS</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--f">
+                <img src="assets/anchor-chain.png" alt="Anchor chain" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">MARITIME ENGINEERING</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--g">
+                <img src="assets/ocean-horizon.png" alt="Ocean horizon" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">GLOBAL REACH</span>
+                    <span class="bento-desc">5 continents, 500+ projects</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--h">
+                <img src="assets/navigation-chart.png" alt="Navigation charts" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">NAVIGATION PLANNING</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--i">
+                <img src="assets/cargo-loading.png" alt="Cargo loading" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">CARGO MANAGEMENT</span>
+                </div>
+            </div>
+            <div class="bento-item bento-item--j">
+                <img src="assets/ship-propeller.png" alt="Ship propeller" loading="lazy" />
+                <div class="bento-overlay">
+                    <span class="bento-tag">DRY DOCK SERVICES</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By / Certification Logos -->
+    <section class="trusted-section">
+        <div class="trusted-inner">
+            <span class="trusted-label">TRUSTED BY LEADING ORGANIZATIONS & CERTIFICATION BODIES</span>
+            <div class="trusted-logos">
+                <div class="trusted-logo" title="International Organization for Standardization">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="28" fill="#1A1A1A">ISO</text></svg>
+                </div>
+                <div class="trusted-logo" title="International Maritime Organization">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="22" fill="#1A1A1A">IMO</text></svg>
+                </div>
+                <div class="trusted-logo" title="Det Norske Veritas">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="24" fill="#1A1A1A">DNV</text></svg>
+                </div>
+                <div class="trusted-logo" title="Bureau Veritas">
+                    <svg viewBox="0 0 120 40" fill="none"><text x="60" y="20" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="11" fill="#1A1A1A">BUREAU</text><text x="60" y="34" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="14" fill="#FF4F38">VERITAS</text></svg>
+                </div>
+                <div class="trusted-logo" title="Lloyd's Register">
+                    <svg viewBox="0 0 120 40" fill="none"><text x="60" y="20" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="11" fill="#1A1A1A">LLOYD'S</text><text x="60" y="34" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="13" fill="#1A1A1A">REGISTER</text></svg>
+                </div>
+                <div class="trusted-logo" title="Indian Register of Shipping">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">IRS</text></svg>
+                </div>
+                <div class="trusted-logo" title="ClassNK - Nippon Kaiji Kyokai">
+                    <svg viewBox="0 0 120 40" fill="none"><text x="60" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="20" fill="#1A1A1A">ClassNK</text></svg>
+                </div>
+                <div class="trusted-logo" title="TÜV Certification">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">TÜV</text></svg>
+                </div>
+                <div class="trusted-logo" title="SGS Certification">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#FF4F38">SGS</text></svg>
+                </div>
+                <div class="trusted-logo" title="BSI - British Standards Institution">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">BSI</text></svg>
+                </div>
+                <div class="trusted-logo" title="American Bureau of Shipping">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">ABS</text></svg>
+                </div>
+                <div class="trusted-logo" title="World Health Organization">
+                    <svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="22" fill="#1A1A1A">WHO</text></svg>
+                </div>
+                <!-- Duplicates for seamless scroll -->
+                <div class="trusted-logo" title="ISO"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="28" fill="#1A1A1A">ISO</text></svg></div>
+                <div class="trusted-logo" title="IMO"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="22" fill="#1A1A1A">IMO</text></svg></div>
+                <div class="trusted-logo" title="DNV"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="24" fill="#1A1A1A">DNV</text></svg></div>
+                <div class="trusted-logo" title="Bureau Veritas"><svg viewBox="0 0 120 40" fill="none"><text x="60" y="20" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="11" fill="#1A1A1A">BUREAU</text><text x="60" y="34" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="14" fill="#FF4F38">VERITAS</text></svg></div>
+                <div class="trusted-logo" title="Lloyd's Register"><svg viewBox="0 0 120 40" fill="none"><text x="60" y="20" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="11" fill="#1A1A1A">LLOYD'S</text><text x="60" y="34" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="13" fill="#1A1A1A">REGISTER</text></svg></div>
+                <div class="trusted-logo" title="IRS"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">IRS</text></svg></div>
+                <div class="trusted-logo" title="ClassNK"><svg viewBox="0 0 120 40" fill="none"><text x="60" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="20" fill="#1A1A1A">ClassNK</text></svg></div>
+                <div class="trusted-logo" title="TÜV"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">TÜV</text></svg></div>
+                <div class="trusted-logo" title="SGS"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#FF4F38">SGS</text></svg></div>
+                <div class="trusted-logo" title="BSI"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">BSI</text></svg></div>
+                <div class="trusted-logo" title="ABS"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="26" fill="#1A1A1A">ABS</text></svg></div>
+                <div class="trusted-logo" title="WHO"><svg viewBox="0 0 100 40" fill="none"><text x="50" y="28" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="800" font-size="22" fill="#1A1A1A">WHO</text></svg></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-inner">
+            <div class="section-header">
+                <span class="section-index">01</span>
+                <span class="section-line"></span>
+                <span class="section-label">WHO WE ARE</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-left">
+                    <h2 class="about-title" data-reveal>
+                        <span>Maritime</span>
+                        <span class="text-accent-stroke">DNA.</span>
+                        <br>
+                        <span>Global</span>
+                        <span>Reach.</span>
+                    </h2>
+                    <div class="about-features" data-reveal>
+                        <div class="about-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L22 7V17L12 22L2 17V7L12 2Z" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M9 12L11 14L16 9" stroke="#FF4F38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>ISO 9001, 14001, 45001, 22000, 27001</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M2 12H22M12 2C15 5 16.5 8.5 16.5 12C16.5 15.5 15 19 12 22M12 2C9 5 7.5 8.5 7.5 12C7.5 15.5 9 19 12 22" stroke="#FF4F38" stroke-width="1"/>
+                            </svg>
+                            <span>Maritime ISM, ISPS & MLC Compliance</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="5" width="18" height="14" rx="2" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M3 9H21" stroke="#FF4F38" stroke-width="1.5"/>
+                                <circle cx="7" cy="15" r="2" stroke="#FF4F38" stroke-width="1"/>
+                            </svg>
+                            <span>Remote Audit & Online Training</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L15 8.5L22 9.5L17 14.5L18 21.5L12 18L6 21.5L7 14.5L2 9.5L9 8.5L12 2Z" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                            </svg>
+                            <span>End-to-End Certification Support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <p class="about-text" data-reveal>
+                        Since 1999, RS Consultancy has been the trusted partner for organizations seeking world-class compliance and certification. We have delivered over <strong>500 projects</strong> across <strong>40+ countries</strong> spanning <strong>5 continents</strong> — and we haven't missed a single deadline.
+                    </p>
+                    <p class="about-text" data-reveal>
+                        Our consultants don't just understand regulations — they've lived them. With decades of deep maritime operations experience, we bring a level of domain expertise that simply cannot be replicated. From the engine room to the boardroom, we understand compliance at every level.
+                    </p>
+                    <p class="about-text" data-reveal>
+                        Our digital-first approach means we can deliver remote audit capabilities, virtual training programs, and real-time consultation anywhere in the world. Combined with our CEO-led engagement model where <strong>Rajeev Ranjan personally oversees every major project</strong>, you get the best of both worlds — technology and personal attention.
+                    </p>
+                    <div class="about-stats-row" data-reveal>
+                        <div class="about-mini-stat">
+                            <span class="about-mini-num">21</span>
+                            <span class="about-mini-label">Service Verticals</span>
+                        </div>
+                        <div class="about-mini-stat">
+                            <span class="about-mini-num">5</span>
+                            <span class="about-mini-label">Continents Covered</span>
+                        </div>
+                        <div class="about-mini-stat">
+                            <span class="about-mini-num">1999</span>
+                            <span class="about-mini-label">Year Founded</span>
+                        </div>
+                    </div>
+                    <div class="about-cta" data-reveal>
+                        <a href="#contact" class="btn-primary">
+                            <span class="btn-text">Discover Our Story</span>
+                            <span class="btn-icon">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M4 14L14 4M14 4H6M14 4V12" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maritime Visual Strip -->
+    <section class="maritime-strip">
+        <div class="maritime-strip-inner">
+            <div class="maritime-strip-item maritime-strip-item--wide">
+                <img src="assets/port-cranes.png" alt="Port operations with cranes" loading="lazy" />
+                <div class="maritime-strip-overlay">
+                    <span class="maritime-strip-tag">PORT OPERATIONS</span>
+                    <span class="maritime-strip-desc">Global logistics & vessel management</span>
+                </div>
+            </div>
+            <div class="maritime-strip-item maritime-strip-item--tall">
+                <img src="assets/bridge-controls.png" alt="Ship bridge navigation" loading="lazy" />
+                <div class="maritime-strip-overlay">
+                    <span class="maritime-strip-tag">BRIDGE NAVIGATION</span>
+                </div>
+            </div>
+            <div class="maritime-strip-item maritime-strip-item--square">
+                <img src="assets/tanker-aerial.png" alt="Tanker at sea" loading="lazy" />
+                <div class="maritime-strip-overlay">
+                    <span class="maritime-strip-tag">FLEET MANAGEMENT</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Differentiators -->
+    <section class="differentiators" id="differentiators">
+        <div class="differentiators-inner">
+            <div class="section-header">
+                <span class="section-index">02</span>
+                <span class="section-line"></span>
+                <span class="section-label">WHY CHOOSE RS CONSULTANCY</span>
+            </div>
+            <h2 class="diff-title" data-reveal>What Sets Us <span class="text-accent-gradient">Apart</span></h2>
+            <div class="diff-grid">
+                <div class="diff-card" data-reveal>
+                    <div class="diff-card-num">01</div>
+                    <div class="diff-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M20 8V20L28 28" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="2" fill="#FF4F38"/>
+                        </svg>
+                    </div>
+                    <h3 class="diff-card-title">25+ Years Continuous</h3>
+                    <p class="diff-card-desc">Operating non-stop since 1999, we bring over a quarter century of accumulated wisdom, proven processes, and deep industry relationships to every engagement.</p>
+                </div>
+                <div class="diff-card" data-reveal>
+                    <div class="diff-card-num">02</div>
+                    <div class="diff-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M14 20L18 24L27 15" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="diff-card-title">100% On-Time Record</h3>
+                    <p class="diff-card-desc">Not a single missed deadline across 500+ projects. Our on-time delivery record is the cornerstone of our reputation and your guarantee of reliability.</p>
+                </div>
+                <div class="diff-card" data-reveal>
+                    <div class="diff-card-num">03</div>
+                    <div class="diff-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="16" r="8" stroke="#1A1A1A" stroke-width="1.5" fill="none"/>
+                            <path d="M8 36C8 28 13.4 24 20 24C26.6 24 32 28 32 36" stroke="#1A1A1A" stroke-width="1.5" fill="none"/>
+                            <circle cx="20" cy="16" r="3" fill="#FF4F38" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <h3 class="diff-card-title">CEO-Led Engagement</h3>
+                    <p class="diff-card-desc">Rajeev Ranjan personally oversees every major project. You get direct access to leadership — no layers of middle management between you and decisions.</p>
+                </div>
+                <div class="diff-card" data-reveal>
+                    <div class="diff-card-num">04</div>
+                    <div class="diff-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 4L8 12V28H32V12L20 4Z" stroke="#1A1A1A" stroke-width="1.5" fill="none"/>
+                            <path d="M8 28L20 20L32 28" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                            <circle cx="20" cy="14" r="3" fill="#FF4F38" opacity="0.2" stroke="#FF4F38" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h3 class="diff-card-title">Maritime DNA</h3>
+                    <p class="diff-card-desc">Our consultants have spent decades inside maritime operations. We don't just study compliance — we've lived it at sea and on shore across the globe.</p>
+                </div>
+                <div class="diff-card" data-reveal>
+                    <div class="diff-card-num">05</div>
+                    <div class="diff-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="6" y="8" width="28" height="24" rx="3" stroke="#1A1A1A" stroke-width="1.5" fill="none"/>
+                            <circle cx="20" cy="20" r="6" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                            <path d="M20 16V20L23 23" stroke="#FF4F38" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="10" cy="12" r="1.5" fill="#FF4F38"/>
+                        </svg>
+                    </div>
+                    <h3 class="diff-card-title">Digital-First Approach</h3>
+                    <p class="diff-card-desc">Remote audit capabilities, online training platforms, and virtual consultation tools. We leverage technology to deliver faster, smarter, and more cost-effective solutions.</p>
+                </div>
+                <div class="diff-card" data-reveal>
+                    <div class="diff-card-num">06</div>
+                    <div class="diff-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="16" stroke="#1A1A1A" stroke-width="1.5" fill="none"/>
+                            <path d="M4 20H36M20 4C24 9 26 14.5 26 20C26 25.5 24 31 20 36M20 4C16 9 14 14.5 14 20C14 25.5 16 31 20 36" stroke="#1A1A1A" stroke-width="1"/>
+                            <circle cx="20" cy="20" r="4" fill="#FF4F38" opacity="0.2" stroke="#FF4F38" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h3 class="diff-card-title">Cross-Sector Expertise</h3>
+                    <p class="diff-card-desc">Beyond maritime — we serve pharma, food, manufacturing, and healthcare sectors. Our 21 service verticals give you full-spectrum compliance coverage under one roof.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="stats-inner">
+            <div class="stats-bg-number">500+</div>
+            <div class="section-header section-header-light">
+                <span class="section-index">03</span>
+                <span class="section-line"></span>
+                <span class="section-label">OUR IMPACT IN NUMBERS</span>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card" data-reveal>
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="22" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M24 8V24L34 34" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-suffix">+</span>
+                    <div class="stat-text">
+                        <span class="stat-label">Years of Continuous Operation</span>
+                        <span class="stat-desc">Established in 1999 — operating non-stop through economic cycles, regulatory changes, and global disruptions. Proven resilience and consistency.</span>
+                    </div>
+                </div>
+                <div class="stat-card" data-reveal>
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="4" y="4" width="40" height="40" rx="2" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M14 34V22M24 34V14M34 34V26" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-suffix">+</span>
+                    <div class="stat-text">
+                        <span class="stat-label">Projects Successfully Delivered</span>
+                        <span class="stat-desc">Spanning maritime compliance, ISO certification, internal auditing, training programs, and regulatory consulting across every major industry.</span>
+                    </div>
+                </div>
+                <div class="stat-card" data-reveal>
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="22" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M4 24H44M24 2C30 8 33 16 33 24C33 32 30 40 24 46M24 2C18 8 15 16 15 24C15 32 18 40 24 46" stroke="#fff" stroke-width="1"/>
+                            <circle cx="24" cy="24" r="4" fill="#FF4F38"/>
+                        </svg>
+                    </div>
+                    <span class="stat-number" data-count="40">0</span>
+                    <span class="stat-suffix">+</span>
+                    <div class="stat-text">
+                        <span class="stat-label">Countries Served Globally</span>
+                        <span class="stat-desc">Active operations across 5 continents — from Southeast Asia to Northern Europe, Middle East to the Americas, and throughout Africa.</span>
+                    </div>
+                </div>
+                <div class="stat-card" data-reveal>
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L44 14V34L24 44L4 34V14L24 4Z" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M16 24L22 30L34 18" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-suffix">%</span>
+                    <div class="stat-text">
+                        <span class="stat-label">On-Time Delivery Rate</span>
+                        <span class="stat-desc">Our cornerstone promise — zero missed deadlines across our entire history. When we commit to a timeline, we deliver. Every single time, without exception.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-inner">
+            <div class="section-header">
+                <span class="section-index">04</span>
+                <span class="section-line"></span>
+                <span class="section-label">WHAT WE DO</span>
+            </div>
+            <div class="services-header-row">
+                <h2 class="services-title" data-reveal>
+                    <span>21 Verticals.</span>
+                    <span class="text-accent-stroke">Full Spectrum</span>
+                    <span>Compliance.</span>
+                </h2>
+                <p class="services-subtitle" data-reveal>End-to-end consulting from first consultation to final certification — covering maritime, industrial, and regulatory compliance across every sector.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-maritime';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">01</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <path d="M18 4L8 12V28H28V12L18 4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M14 28V20H22V28" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="18" cy="14" r="2" fill="#FF4F38"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">Maritime ISM & ISPS</h3>
+                    <p class="service-desc">International Safety Management and Ship & Port Facility Security Code compliance — document development, implementation, and certification support.</p>
+                    <ul class="service-tags">
+                        <li>ISM Code</li>
+                        <li>ISPS Code</li>
+                        <li>SMS Development</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-maritime" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-iso';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">02</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <rect x="6" y="8" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M6 14H30" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="12" cy="22" r="3" stroke="#FF4F38" stroke-width="1.5" fill="none"/>
+                                <path d="M18 20H26M18 24H22" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">ISO Certification</h3>
+                    <p class="service-desc">Complete ISO certification support covering quality, environment, safety, food, information security, and more. From gap analysis to final certification.</p>
+                    <ul class="service-tags">
+                        <li>ISO 9001</li>
+                        <li>ISO 14001</li>
+                        <li>ISO 45001</li>
+                        <li>ISO 22000</li>
+                        <li>ISO 27001</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-iso" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-iso';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">03</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <path d="M18 4L30 10V22C30 28 24 33 18 34C12 33 6 28 6 22V10L18 4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M14 18L17 21L23 15" stroke="#FF4F38" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">Internal Auditing</h3>
+                    <p class="service-desc">Comprehensive internal audit programs with both remote and on-site capabilities. We identify gaps, assess risks, and prepare you for external certification audits.</p>
+                    <ul class="service-tags">
+                        <li>Remote Audits</li>
+                        <li>Gap Analysis</li>
+                        <li>Risk Assessment</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-iso" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-maritime';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">04</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <circle cx="18" cy="18" r="14" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M4 18H32M18 4C22 8 24 13 24 18C24 23 22 28 18 32M18 4C14 8 12 13 12 18C12 23 14 28 18 32" stroke="currentColor" stroke-width="1"/>
+                                <circle cx="18" cy="18" r="3" fill="#FF4F38" opacity="0.3"/>
+                                <circle cx="18" cy="18" r="1.5" fill="#FF4F38"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">MLC & Flag State</h3>
+                    <p class="service-desc">Maritime Labour Convention compliance and Flag State inspection support. Ensure your vessels and operations meet international maritime labour standards.</p>
+                    <ul class="service-tags">
+                        <li>MLC 2006</li>
+                        <li>Flag State</li>
+                        <li>Port State Control</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-maritime" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-training';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">05</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <rect x="8" y="6" width="20" height="26" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M12 12H24M12 16H20M12 20H24M12 24H16" stroke="currentColor" stroke-width="1"/>
+                                <rect x="20" y="22" width="6" height="6" rx="1" fill="#FF4F38" opacity="0.2" stroke="#FF4F38" stroke-width="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">Training & Development</h3>
+                    <p class="service-desc">Online and on-site training programs for compliance teams, auditors, and leadership. Customized curricula built around your organization's specific needs and standards.</p>
+                    <ul class="service-tags">
+                        <li>Online Training</li>
+                        <li>Workshops</li>
+                        <li>Lead Auditor</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-training" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-safety';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">06</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <path d="M6 28L14 12L22 22L30 8" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                                <circle cx="14" cy="12" r="3" fill="#FF4F38" opacity="0.3" stroke="#FF4F38" stroke-width="1"/>
+                                <circle cx="30" cy="8" r="3" fill="#FF4F38" opacity="0.3" stroke="#FF4F38" stroke-width="1"/>
+                                <path d="M6 32H30" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">Pharma & Healthcare GMP</h3>
+                    <p class="service-desc">Good Manufacturing Practice, GLP, and regulatory compliance for pharmaceutical and healthcare sectors. WHO-GMP, USFDA, and EU GMP standards covered comprehensively.</p>
+                    <ul class="service-tags">
+                        <li>WHO-GMP</li>
+                        <li>USFDA</li>
+                        <li>EU GMP</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-safety" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-food';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">07</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <path d="M18 4L32 12V28L18 36L4 28V12L18 4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M18 4V36M4 12L32 28M32 12L4 28" stroke="currentColor" stroke-width="0.5" opacity="0.5"/>
+                                <circle cx="18" cy="20" r="5" fill="#FF4F38" opacity="0.15" stroke="#FF4F38" stroke-width="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">Food Safety & HACCP</h3>
+                    <p class="service-desc">HACCP implementation, FSSC 22000, and food safety management systems for processing, packaging, and distribution operations worldwide.</p>
+                    <ul class="service-tags">
+                        <li>HACCP</li>
+                        <li>FSSC 22000</li>
+                        <li>BRC</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-food" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-item" data-reveal onclick="window.location.href='../NEW SERVICES/index.html#cat-energy';" style="cursor: pointer;">
+                    <div class="service-top">
+                        <div class="service-num">08</div>
+                        <div class="service-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <rect x="4" y="10" width="28" height="18" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M4 16H32" stroke="currentColor" stroke-width="1"/>
+                                <path d="M18 4V10" stroke="#FF4F38" stroke-width="2"/>
+                                <circle cx="18" cy="4" r="2" fill="#FF4F38"/>
+                                <path d="M10 22H16M10 26H26" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="service-name">Environmental & Energy</h3>
+                    <p class="service-desc">Environmental management systems, energy auditing, carbon footprint assessment, and sustainability consulting aligned with global green standards.</p>
+                    <ul class="service-tags">
+                        <li>ISO 14001</li>
+                        <li>ISO 50001</li>
+                        <li>Carbon Audit</li>
+                    </ul>
+                    <a href="../NEW SERVICES/index.html#cat-energy" class="service-link">
+                        <span>Learn More</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries" id="industries">
+        <div class="industries-inner">
+            <div class="section-header">
+                <span class="section-index">05</span>
+                <span class="section-line"></span>
+                <span class="section-label">INDUSTRIES WE SERVE</span>
+            </div>
+            <h2 class="industries-title" data-reveal>From the <span class="text-accent-gradient">Open Sea</span> to the <span class="text-accent-gradient">Factory Floor</span></h2>
+            <div class="industries-grid">
+                <div class="industry-card" data-reveal>
+                    <img src="https://images.pexels.com/photos/1095814/pexels-photo-1095814.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Maritime & Shipping" class="industry-card-bg" loading="lazy">
+                    <div class="industry-card-content">
+                        <h4>Maritime & Shipping</h4>
+                        <p>Ship management, port operations, offshore, and vessel compliance for the global maritime industry.</p>
+                    </div>
+                </div>
+                <div class="industry-card" data-reveal>
+                    <img src="https://images.pexels.com/photos/3735169/pexels-photo-3735169.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pharmaceuticals" class="industry-card-bg" loading="lazy">
+                    <div class="industry-card-content">
+                        <h4>Pharmaceuticals</h4>
+                        <p>GMP, GLP, pharmacovigilance, and regulatory compliance for drug manufacturing and distribution.</p>
+                    </div>
+                </div>
+                <div class="industry-card" data-reveal>
+                    <img src="https://images.pexels.com/photos/257636/pexels-photo-257636.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Manufacturing" class="industry-card-bg" loading="lazy">
+                    <div class="industry-card-content">
+                        <h4>Manufacturing</h4>
+                        <p>Quality management, operational excellence, and safety compliance for manufacturing operations.</p>
+                    </div>
+                </div>
+                <div class="industry-card" data-reveal>
+                    <img src="https://images.pexels.com/photos/2363311/pexels-photo-2363311.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Healthcare" class="industry-card-bg" loading="lazy">
+                    <div class="industry-card-content">
+                        <h4>Healthcare</h4>
+                        <p>Hospital accreditation, NABH, clinical lab quality, and patient safety management systems.</p>
+                    </div>
+                </div>
+                <div class="industry-card" data-reveal>
+                    <img src="https://images.pexels.com/photos/205961/pexels-photo-205961.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Food & Beverage" class="industry-card-bg" loading="lazy">
+                    <div class="industry-card-content">
+                        <h4>Food & Beverage</h4>
+                        <p>HACCP, FSSAI, food safety management, and supply chain compliance for F&B processors.</p>
+                    </div>
+                </div>
+                <div class="industry-card" data-reveal>
+                    <img src="https://images.pexels.com/photos/6686455/pexels-photo-6686455.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Oil & Gas / Energy" class="industry-card-bg" loading="lazy">
+                    <div class="industry-card-content">
+                        <h4>Oil & Gas / Energy</h4>
+                        <p>HSE management, operational risk assessment, and regulatory compliance for energy sector operations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="process-inner">
+            <div class="section-header">
+                <span class="section-index">06</span>
+                <span class="section-line"></span>
+                <span class="section-label">HOW WE WORK</span>
+            </div>
+            <div class="process-header-row">
+                <h2 class="process-title" data-reveal>
+                    From First Consultation
+                    <br>
+                    <span class="text-accent-gradient">to Final Certification.</span>
+                </h2>
+                <p class="process-subtitle" data-reveal>Our proven four-phase methodology ensures systematic progress, minimal disruption, and guaranteed outcomes. Every step is tracked, documented, and delivered on time.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step" data-reveal>
+                    <div class="process-step-num">
+                        <span>01</span>
+                        <svg class="process-step-circle" width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="38" stroke="#FF4F38" stroke-width="1" fill="none" stroke-dasharray="239" stroke-dashoffset="239" class="step-progress"/>
+                        </svg>
+                    </div>
+                    <div class="process-step-content">
+                        <h3>Consultation & Discovery</h3>
+                        <p>Deep-dive into your organization's needs, current compliance status, regulatory environment, and strategic goals. We map your entire compliance landscape before making any recommendations.</p>
+                        <ul class="process-checklist">
+                            <li>Stakeholder interviews</li>
+                            <li>Current state assessment</li>
+                            <li>Regulatory requirement mapping</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step" data-reveal>
+                    <div class="process-step-num">
+                        <span>02</span>
+                        <svg class="process-step-circle" width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="38" stroke="#FF4F38" stroke-width="1" fill="none" stroke-dasharray="239" stroke-dashoffset="239" class="step-progress"/>
+                        </svg>
+                    </div>
+                    <div class="process-step-content">
+                        <h3>Gap Analysis & Planning</h3>
+                        <p>Systematic assessment identifying gaps between current practices and required standards. We create a detailed roadmap with clear milestones, timelines, and resource requirements.</p>
+                        <ul class="process-checklist">
+                            <li>Gap identification report</li>
+                            <li>Risk-prioritized action plan</li>
+                            <li>Timeline & resource allocation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step" data-reveal>
+                    <div class="process-step-num">
+                        <span>03</span>
+                        <svg class="process-step-circle" width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="38" stroke="#FF4F38" stroke-width="1" fill="none" stroke-dasharray="239" stroke-dashoffset="239" class="step-progress"/>
+                        </svg>
+                    </div>
+                    <div class="process-step-content">
+                        <h3>Implementation & Training</h3>
+                        <p>Hands-on support building management systems, documentation, SOPs, and training your teams. We work alongside your people to build lasting internal capability.</p>
+                        <ul class="process-checklist">
+                            <li>System documentation development</li>
+                            <li>Staff training programs</li>
+                            <li>Internal audit preparation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step" data-reveal>
+                    <div class="process-step-num">
+                        <span>04</span>
+                        <svg class="process-step-circle" width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="38" stroke="#FF4F38" stroke-width="1" fill="none" stroke-dasharray="239" stroke-dashoffset="239" class="step-progress"/>
+                        </svg>
+                    </div>
+                    <div class="process-step-content">
+                        <h3>Certification & Beyond</h3>
+                        <p>Final audit preparation, CB coordination, and support through to successful certification. Plus ongoing surveillance audit support and continuous improvement consulting.</p>
+                        <ul class="process-checklist">
+                            <li>Pre-certification mock audit</li>
+                            <li>Certification body coordination</li>
+                            <li>Post-certification support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section class="leadership" id="leadership">
+        <div class="leadership-inner">
+            <div class="section-header">
+                <span class="section-index">07</span>
+                <span class="section-line"></span>
+                <span class="section-label">LEADERSHIP</span>
+            </div>
+            <div class="leadership-grid">
+                <div class="leadership-visual" data-reveal>
+                    <div class="leadership-badge">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                            <circle cx="60" cy="60" r="55" stroke="#FF4F38" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+                            <circle cx="60" cy="60" r="45" stroke="#1A1A1A" stroke-width="0.5" fill="none"/>
+                            <text x="60" y="55" text-anchor="middle" fill="#1A1A1A" font-family="Space Grotesk" font-weight="700" font-size="20">CEO</text>
+                            <text x="60" y="72" text-anchor="middle" fill="#FF4F38" font-family="Space Grotesk" font-weight="500" font-size="9" letter-spacing="2">LED PROJECT</text>
+                        </svg>
+                    </div>
+                    <div class="leadership-quote-mark">"</div>
+                </div>
+                <div class="leadership-content">
+                    <h2 class="leadership-name" data-reveal>Rajeev Ranjan</h2>
+                    <span class="leadership-role" data-reveal>Founder & CEO, RS Consultancy</span>
+                    <blockquote class="leadership-quote" data-reveal>
+                        "Every project at RS Consultancy receives my personal attention. I believe that compliance excellence starts at the top — which is why I directly oversee every major engagement. Our clients deserve nothing less than leadership-level commitment to their success."
+                    </blockquote>
+                    <div class="leadership-facts" data-reveal>
+                        <div class="leadership-fact">
+                            <span class="leadership-fact-num">25+</span>
+                            <span class="leadership-fact-label">Years Leading RS Consultancy</span>
+                        </div>
+                        <div class="leadership-fact">
+                            <span class="leadership-fact-num">500+</span>
+                            <span class="leadership-fact-label">Projects Personally Overseen</span>
+                        </div>
+                        <div class="leadership-fact">
+                            <span class="leadership-fact-num">40+</span>
+                            <span class="leadership-fact-label">Countries of Operations</span>
+                        </div>
+                    </div>
+                    <p class="leadership-bio" data-reveal>
+                        With decades of deep maritime operations expertise, Rajeev built RS Consultancy from the ground up into one of the most trusted names in global compliance consulting. His hands-on leadership style and personal engagement with every major client ensures that the firm's 100% on-time delivery record remains unbroken.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Reach Banner -->
+    <section class="global-banner">
+        <div class="global-banner-inner">
+            <div class="global-banner-content" data-reveal>
+                <h3 class="global-banner-title">Global Reach. Local Expertise.</h3>
+                <p class="global-banner-desc">Operating across <strong>5 continents</strong> — Asia, Europe, Africa, Americas, and the Middle East. Our digital-first approach means we can deploy anywhere, anytime, with the same level of precision and reliability.</p>
+            </div>
+            <div class="global-banner-stats">
+                <div class="global-stat" data-reveal>
+                    <span class="global-stat-region">Asia-Pacific</span>
+                    <div class="global-stat-bar"><div class="global-stat-fill" style="--fill-width: 90%;"></div></div>
+                </div>
+                <div class="global-stat" data-reveal>
+                    <span class="global-stat-region">Europe</span>
+                    <div class="global-stat-bar"><div class="global-stat-fill" style="--fill-width: 75%;"></div></div>
+                </div>
+                <div class="global-stat" data-reveal>
+                    <span class="global-stat-region">Middle East & Africa</span>
+                    <div class="global-stat-bar"><div class="global-stat-fill" style="--fill-width: 70%;"></div></div>
+                </div>
+                <div class="global-stat" data-reveal>
+                    <span class="global-stat-region">Americas</span>
+                    <div class="global-stat-bar"><div class="global-stat-fill" style="--fill-width: 55%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-inner">
+            <div class="contact-bg-text">RS</div>
+            <div class="contact-content">
+                <div class="section-header section-header-light">
+                    <span class="section-index">08</span>
+                    <span class="section-line"></span>
+                    <span class="section-label">START YOUR JOURNEY</span>
+                </div>
+                <h2 class="contact-title" data-reveal>
+                    Ready to achieve
+                    <br>
+                    <span class="contact-title-accent">compliance excellence?</span>
+                </h2>
+                <p class="contact-desc" data-reveal>
+                    Whether you need maritime ISM certification, ISO implementation, or regulatory consulting — our CEO-led team is ready to deliver. With 100% on-time delivery across 500+ projects, your success is guaranteed.
+                </p>
+                <div class="contact-btns" data-reveal>
+                    <a href="#" class="btn-primary btn-primary-light">
+                        <span class="btn-text">Start a Consultation</span>
+                        <span class="btn-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M4 14L14 4M14 4H6M14 4V12" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <a href="#" class="btn-secondary">
+                        <span class="btn-text">Download Company Profile</span>
+                    </a>
+                </div>
+                <div class="contact-features" data-reveal>
+                    <div class="contact-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L18 6V14L10 18L2 14V6L10 2Z" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M7 10L9 12L14 7" stroke="#FF4F38" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>Free Initial Consultation</span>
+                    </div>
+                    <div class="contact-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L18 6V14L10 18L2 14V6L10 2Z" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M7 10L9 12L14 7" stroke="#FF4F38" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>CEO-Led Project Review</span>
+                    </div>
+                    <div class="contact-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L18 6V14L10 18L2 14V6L10 2Z" stroke="#FF4F38" stroke-width="1" fill="none"/>
+                            <path d="M7 10L9 12L14 7" stroke="#FF4F38" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>100% On-Time Guarantee</span>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-info">
+                <div class="contact-info-item" data-reveal>
+                    <span class="contact-info-label">EMAIL</span>
+                    <a href="mailto:info@rsconsultancy.com" class="contact-info-value">info@rsconsultancy.com</a>
+                </div>
+                <div class="contact-info-item" data-reveal>
+                    <span class="contact-info-label">PHONE</span>
+                    <a href="tel:+911234567890" class="contact-info-value">+91 123 456 7890</a>
+                </div>
+                <div class="contact-info-item" data-reveal>
+                    <span class="contact-info-label">GLOBAL OPERATIONS</span>
+                    <span class="contact-info-value">40+ Countries • 5 Continents</span>
+                </div>
+                <div class="contact-info-item" data-reveal>
+                    <span class="contact-info-label">OFFICE HOURS</span>
+                    <span class="contact-info-value">Mon–Sat, 9:00 AM – 6:00 PM IST</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+                        <path d="M22 3L41 13V33L22 43L3 33V13L22 3Z" stroke="#555" stroke-width="1.5" fill="none"/>
+                        <text x="22" y="26" text-anchor="middle" fill="#999" font-family="Space Grotesk" font-weight="700" font-size="11">RS</text>
+                    </svg>
+                    <div class="footer-brand-text">
+                        <span class="footer-brand-name">RS Consultancy</span>
+                        <span class="footer-brand-tagline">Maritime DNA. Global Reach. Digital-First.</span>
+                    </div>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Navigate</h5>
+                        <a href="#about" class="footer-link">About Us</a>
+                        <a href="#services" class="footer-link">Services</a>
+                        <a href="#industries" class="footer-link">Industries</a>
+                        <a href="#stats" class="footer-link">Our Impact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Services</h5>
+                        <a href="#" class="footer-link">Maritime ISM/ISPS</a>
+                        <a href="#" class="footer-link">ISO Certification</a>
+                        <a href="#" class="footer-link">Internal Auditing</a>
+                        <a href="#" class="footer-link">Training Programs</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Connect</h5>
+                        <a href="#contact" class="footer-link">Contact Us</a>
+                        <a href="mailto:info@rsconsultancy.com" class="footer-link">Email</a>
+                        <a href="#" class="footer-link">LinkedIn</a>
+                        <a href="#" class="footer-link">Company Profile</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copyright">&copy; 2025 RS Consultancy. All rights reserved.</span>
+                <div class="footer-bottom-links">
+                    <a href="#" class="footer-bottom-link">Privacy Policy</a>
+                    <a href="#" class="footer-bottom-link">Terms of Service</a>
+                    <a href="#" class="footer-bottom-link">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMMI — Capability Maturity Model Integration | RS Consultancy</title>
+  <meta name="description" content="CMMI process improvement for software, IT, and technology organizations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="service-page.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+      <div class="preloader-inner">
+          <div style="display: flex; flex-direction: column; align-items: center;">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none" style="margin-bottom: 20px; animation: preloaderPulse 2s ease-in-out infinite;">
+                  <path d="M15 55 L40 20 L65 55" stroke="#1A1A1A" stroke-width="4" fill="none" stroke-linejoin="round"/>
+                  <path d="M28 65 L40 45 L52 65" fill="#FF4F38" />
+              </svg>
+              <div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 6px; color: #1A1A1A; margin-bottom: 30px;">
+                  RS <span style="color: #FF4F38;">CONSULTANCY</span>
+              </div>
+          </div>
+          <div class="preloader-bar">
+              <div class="preloader-bar-fill" id="preloaderFill"></div>
+          </div>
+          <div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 500; color: #555; letter-spacing: 2px;">
+              <span class="preloader-count" id="preloaderCount" style="font-variant-numeric: tabular-nums;">0</span>%
+          </div>
+      </div>
+  </div>
+    <!-- Navigation -->
+  <nav class="sp-nav" id="navbar">
+      <div class="nav-inner">
+          <a href="../../new home/index.html" class="nav-logo">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                  <path d="M8 24 L18 10 L28 24" stroke="#1A1A1A" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+                  <path d="M13 28 L18 20 L23 28" fill="#FF4F38" />
+              </svg>
+              <span class="nav-logo-text">RS CONSULTANCY</span>
+          </a>
+          <div class="sp-nav-links">
+              <a href="../../new home/index.html" class="sp-nav-link"><span>HOME</span></a>
+              <div class="nav-item has-dropdown">
+                  <a href="../../new about 4/index.html" class="sp-nav-link"><span>ABOUT</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../../new about 4/index.html#story" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 3h4a2 2 0 012 2v7a1.5 1.5 0 00-1.5-1.5H2z" stroke="currentColor" stroke-width="1.2"/><path d="M12 3H8a2 2 0 00-2 2v7a1.5 1.5 0 011.5-1.5H12z" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Our Story</span>
+                          </a>
+                          <a href="../../new about 4/index.html#leadership" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="3" stroke="currentColor" stroke-width="1.2"/><path d="M2 13c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Leadership</span>
+                          </a>
+                          <a href="../../new about 4/index.html#values" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Core Values</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../../new about 4/index.html" class="nav-dropdown-cta">
+                              <span>View Full About Page</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <div class="nav-item has-dropdown">
+                  <a href="../index.html" class="sp-nav-link active"><span>SERVICES</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../index.html#cat-iso" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M5 7l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+                              <span>ISO Certifications</span>
+                          </a>
+                          <a href="../index.html#cat-maritime" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 11l1.5-1.5h9L13 11M2.5 9.5V4l2.5-2.5h4L11.5 4v5.5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Maritime Services</span>
+                          </a>
+                          <a href="../index.html#cat-safety" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L12 3.5V7c0 3-2.5 5-5 5.5C4.5 12 2 10 2 7V3.5L7 1z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Safety & Compliance</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../index.html" class="nav-dropdown-cta">
+                              <span>View All 21 Services</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <a href="../../new home/index.html#industries" class="sp-nav-link"><span>INDUSTRIES</span></a>
+              <a href="../../new home/index.html#contact" class="sp-nav-link"><span>CONTACT</span></a>
+          </div>
+          <div class="nav-right">
+              <a href="../../new home/index.html#contact" class="nav-cta-btn">GET A CONSULTATION</a>
+              <button class="nav-menu-btn" id="menuBtn">
+                  <div class="menu-icon"><span></span><span></span><span></span></div>
+              </button>
+          </div>
+      </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-inner">
+          <a href="../../new home/index.html" class="mobile-menu-link" data-index="00">HOME</a>
+          <a href="../../new about 4/index.html" class="mobile-menu-link" data-index="01">ABOUT</a>
+          <a href="../index.html" class="mobile-menu-link" data-index="02">SERVICES</a>
+          <a href="../../new home/index.html#industries" class="mobile-menu-link" data-index="03">INDUSTRIES</a>
+          <a href="../../new home/index.html#contact" class="mobile-menu-link" data-index="04">CONTACT</a>
+      </div>
+  </div>
+
+  <section class="sp-hero" style="--service-accent:#4A3AE8; --service-accent-bg:rgba(74,58,232,0.08); --service-accent-bg-hover:rgba(74,58,232,0.15);">
+    <div class="sp-hero-inner">
+      <div>
+        <div class="sp-breadcrumb">
+          <a href="../index.html">Home</a><span class="sep">/</span>
+          <a href="../index.html#services">Services</a><span class="sep">/</span>
+          <span class="current">CMMI</span>
+        </div>
+        <div class="sp-hero-badge">Quality — 016</div>
+        <h1 class="sp-hero-title">CMMI</h1>
+        <div class="sp-hero-subtitle">Capability Maturity Model Integration — Process Excellence</div>
+        <p class="sp-hero-desc">CMMI helps organizations streamline process improvements and decrease risks in software development, service delivery, and product development. RS Consultancy guides organizations through systematic process improvement to achieve higher maturity levels and SCAMPI appraisal readiness.</p>
+        <div class="sp-hero-actions">
+          <a href="#contact" class="sp-btn-primary"><span>Get Started</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="#deliverables" class="sp-btn-outline">View Deliverables</a>
+        </div>
+      </div>
+      <div class="sp-hero-sidebar">
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">5</div><div class="sp-hero-stat-label">Maturity Levels</div><div class="sp-hero-stat-desc">From Initial through Managed, Defined, Quantitatively Managed, to Optimizing.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">22</div><div class="sp-hero-stat-label">Process Areas</div><div class="sp-hero-stat-desc">Comprehensive coverage across all CMMI process areas.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">35%</div><div class="sp-hero-stat-label">Risk Reduction</div><div class="sp-hero-stat-desc">Average reduction in project risks through systematic improvement.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Overview</div>
+    <h2 class="sp-section-title">What is CMMI?</h2>
+    <div class="sp-overview-grid">
+      <div class="sp-overview-text">
+        <p>CMMI is a process-level improvement training and appraisal program developed by the Software Engineering Institute at Carnegie Mellon University. It provides a framework for process improvement across five maturity levels.</p>
+        <p>The five levels are: Level 1 (Initial) — unpredictable and reactive; Level 2 (Managed) — planned and executed; Level 3 (Defined) — characterized and proactive; Level 4 (Quantitatively Managed) — measured and controlled; Level 5 (Optimizing) — continuous improvement.</p>
+        <p>RS Consultancy helps software companies, IT service providers, and technology organizations assess their current maturity, develop improvement roadmaps, implement process areas, establish measurement systems, and prepare for SCAMPI appraisals.</p>
+      </div>
+      <div class="sp-overview-sidebar">
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>Process Maturity</h4><p>Systematic advancement through maturity levels.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div><h4>Measurable Improvement</h4><p>Data-driven process performance management.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><div><h4>Organizational Learning</h4><p>Building organizational capability through process definition.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Our Approach</div>
+      <h2 class="sp-section-title">Key Features of Our Implementation</h2>
+      <div class="sp-features-grid">
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">01</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Maturity Level Assessment</h3><p class="sp-feature-desc">Comprehensive evaluation of current organizational processes against CMMI model requirements using gap analysis methodology. Identification of strengths and improvement opportunities for each process area.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">02</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Process Area Implementation</h3><p class="sp-feature-desc">Systematic implementation of required process areas for your target maturity level. Process definition, institutionalization, work product templates, and role assignment.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">03</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Organizational Process Definition</h3><p class="sp-feature-desc">Establishment of the organization's standard processes, process asset library, tailoring guidelines, and measurement repository.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">04</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Quantitative Process Management</h3><p class="sp-feature-desc">Statistical process control for critical sub-processes, process performance baselines, process performance models, and quantitative project management.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">05</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">SCAMPI Appraisal Preparation</h3><p class="sp-feature-desc">Complete preparation for SCAMPI appraisal including evidence collection, practice characterization, and team coaching for interviews and presentations.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">06</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Process Improvement Infrastructure</h3><p class="sp-feature-desc">Establishment of an Engineering Process Group (EPG), process improvement governance, training programs, and continuous improvement mechanisms.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark" id="deliverables">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Deliverables</div>
+      <h2 class="sp-section-title">What You Receive</h2>
+      <div class="sp-deliverables">
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Gap Analysis Report</strong> — Current state assessment against target maturity level requirements</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Process Improvement Roadmap</strong> — Phased implementation plan with milestones and resource requirements</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Standard Process Library</strong> — Documented organizational standard processes with tailoring guidelines</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Process Assets</strong> — Templates, checklists, guidelines, and examples for all process areas</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Measurement System</strong> — KPIs, metrics definitions, data collection procedures, and dashboards</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Training Programs</strong> — CMMI awareness, process area training, and internal assessor training</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>SCAMPI Evidence Package</strong> — Organized evidence collection demonstrating process implementation</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Appraisal Readiness Report</strong> — Pre-appraisal assessment confirming readiness for formal SCAMPI</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Benefits</div>
+    <h2 class="sp-section-title">Why This Matters for Your Business</h2>
+    <div class="sp-benefits-grid">
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Process Maturity</h3><p class="sp-benefit-desc">Systematic improvement from ad-hoc processes to optimized, predictable operations.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Project Success</h3><p class="sp-benefit-desc">Higher on-time, on-budget delivery rates through disciplined project management.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Customer Confidence</h3><p class="sp-benefit-desc">CMMI appraisal demonstrates process capability and organizational maturity.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Competitive Advantage</h3><p class="sp-benefit-desc">CMMI certification is increasingly required by government and enterprise clients.</p></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Industries We Serve</div>
+      <h2 class="sp-section-title">Applicable Industries</h2>
+      <div class="sp-industries-grid">
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Software Development</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> IT Services</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> System Integration</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Defense and Aerospace</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Banking and Finance</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Healthcare IT</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Telecom</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Consulting</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Implementation Process</div>
+      <h2 class="sp-section-title">Our Methodology</h2>
+      <div class="sp-process-steps">
+        <div class="sp-process-card"><div class="sp-process-num">01</div><h3 class="sp-process-title">Current State Assessment</h3><p class="sp-process-desc">Evaluation of existing processes against CMMI model requirements.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">02</div><h3 class="sp-process-title">Roadmap Development</h3><p class="sp-process-desc">Process improvement plan with priorities, timeline, and resources.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">03</div><h3 class="sp-process-title">Process Implementation</h3><p class="sp-process-desc">Systematic definition and deployment of required process areas.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">04</div><h3 class="sp-process-title">Institutionalization</h3><p class="sp-process-desc">Training, mentoring, and embedding processes into daily operations.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">05</div><h3 class="sp-process-title">SCAMPI Appraisal</h3><p class="sp-process-desc">Evidence collection, mock appraisal, and formal SCAMPI support.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">FAQ</div>
+    <h2 class="sp-section-title">Frequently Asked Questions</h2>
+    <div class="sp-faq-list">
+      <div class="sp-faq-item"><div class="sp-faq-question">What CMMI level should we target?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">Most organizations start with Level 3 (Defined). Level 2 is a stepping stone for organizations with very immature processes. Levels 4 and 5 require quantitative management capability. RS Consultancy helps you determine the right target.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">How long does it take to achieve CMMI Level 3?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">Typically 12-18 months from gap analysis to successful SCAMPI appraisal. Organizations with existing quality systems may achieve it faster.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">What is a SCAMPI appraisal?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">SCAMPI (Standard CMMI Appraisal Method for Process Improvement) is the formal appraisal method. A SCAMPI A appraisal is the most rigorous and results in an official maturity level rating.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">Is CMMI relevant for non-software organizations?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">Yes, CMMI has models for Development, Services, and Supplier Management. Any organization seeking to improve its processes can benefit from CMMI.</div></div></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Related Services</div>
+      <h2 class="sp-section-title">You May Also Be Interested In</h2>
+      <div class="sp-related-grid">
+        <a href="iso-9001.html" class="sp-related-card"><div class="sp-related-card-label">ISO</div><h3 class="sp-related-card-title">ISO 9001 QMS</h3><p class="sp-related-card-desc">Quality management foundation complementing CMMI process maturity.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="tqm.html" class="sp-related-card"><div class="sp-related-card-label">Quality</div><h3 class="sp-related-card-title">TQM</h3><p class="sp-related-card-desc">Continuous improvement methodologies to enhance CMMI implementation.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="iso-training.html" class="sp-related-card"><div class="sp-related-card-label">Training</div><h3 class="sp-related-card-title">ISO Training</h3><p class="sp-related-card-desc">Process improvement and quality management training programs.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-cta" id="contact">
+    <div class="sp-cta-inner reveal">
+      <h2 class="sp-cta-title">Ready to <span>Level Up</span> Your Processes?</h2>
+      <p class="sp-cta-desc">Let RS Consultancy guide your organization through a seamless implementation. Contact us today for a free initial consultation.</p>
+      <div class="sp-cta-actions">
+        <a href="#" class="sp-btn-primary"><span>Request a Consultation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="../index.html#services" class="sp-btn-outline">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="sp-footer">
+    <div class="sp-footer-top">
+      <div><div class="sp-footer-brand-text">RS<span>.</span>Consultancy</div><p class="sp-footer-brand-desc">Your trusted partner for ISO certifications, maritime compliance, safety standards, and digital transformation.</p></div>
+      <div><div class="sp-footer-col-title">Services</div><div class="sp-footer-col-links"><a href="../index.html#cat-iso">ISO</a><a href="../index.html#cat-maritime">Maritime</a><a href="../index.html#cat-safety">Safety</a><a href="../index.html#cat-tech">Technology</a></div></div>
+      <div><div class="sp-footer-col-title">Company</div><div class="sp-footer-col-links"><a href="#">About</a><a href="#">Case Studies</a><a href="#">Careers</a></div></div>
+      <div><div class="sp-footer-col-title">Connect</div><div class="sp-footer-col-links"><a href="#">info@rsconsultancy.com</a><a href="#">+91-XXXX-XXXXXX</a></div></div>
+    </div>
+    <div class="sp-footer-bottom"><div class="sp-footer-copy">&copy; 2026 RS Consultancy. All rights reserved.</div></div>
+  </footer>
+  <button class="sp-back-to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script src="service-page.js"></script>
+</body>
+</html>

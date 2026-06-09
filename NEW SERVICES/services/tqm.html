@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TQM — Total Quality Management | RS Consultancy</title>
+  <meta name="description" content="Total Quality Management with Six Sigma, Kaizen, Lean, and 5S methodologies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="service-page.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+      <div class="preloader-inner">
+          <div style="display: flex; flex-direction: column; align-items: center;">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none" style="margin-bottom: 20px; animation: preloaderPulse 2s ease-in-out infinite;">
+                  <path d="M15 55 L40 20 L65 55" stroke="#1A1A1A" stroke-width="4" fill="none" stroke-linejoin="round"/>
+                  <path d="M28 65 L40 45 L52 65" fill="#FF4F38" />
+              </svg>
+              <div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 6px; color: #1A1A1A; margin-bottom: 30px;">
+                  RS <span style="color: #FF4F38;">CONSULTANCY</span>
+              </div>
+          </div>
+          <div class="preloader-bar">
+              <div class="preloader-bar-fill" id="preloaderFill"></div>
+          </div>
+          <div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 500; color: #555; letter-spacing: 2px;">
+              <span class="preloader-count" id="preloaderCount" style="font-variant-numeric: tabular-nums;">0</span>%
+          </div>
+      </div>
+  </div>
+    <!-- Navigation -->
+  <nav class="sp-nav" id="navbar">
+      <div class="nav-inner">
+          <a href="../../new home/index.html" class="nav-logo">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                  <path d="M8 24 L18 10 L28 24" stroke="#1A1A1A" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+                  <path d="M13 28 L18 20 L23 28" fill="#FF4F38" />
+              </svg>
+              <span class="nav-logo-text">RS CONSULTANCY</span>
+          </a>
+          <div class="sp-nav-links">
+              <a href="../../new home/index.html" class="sp-nav-link"><span>HOME</span></a>
+              <div class="nav-item has-dropdown">
+                  <a href="../../new about 4/index.html" class="sp-nav-link"><span>ABOUT</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../../new about 4/index.html#story" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 3h4a2 2 0 012 2v7a1.5 1.5 0 00-1.5-1.5H2z" stroke="currentColor" stroke-width="1.2"/><path d="M12 3H8a2 2 0 00-2 2v7a1.5 1.5 0 011.5-1.5H12z" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Our Story</span>
+                          </a>
+                          <a href="../../new about 4/index.html#leadership" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="3" stroke="currentColor" stroke-width="1.2"/><path d="M2 13c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Leadership</span>
+                          </a>
+                          <a href="../../new about 4/index.html#values" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Core Values</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../../new about 4/index.html" class="nav-dropdown-cta">
+                              <span>View Full About Page</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <div class="nav-item has-dropdown">
+                  <a href="../index.html" class="sp-nav-link active"><span>SERVICES</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../index.html#cat-iso" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M5 7l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+                              <span>ISO Certifications</span>
+                          </a>
+                          <a href="../index.html#cat-maritime" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 11l1.5-1.5h9L13 11M2.5 9.5V4l2.5-2.5h4L11.5 4v5.5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Maritime Services</span>
+                          </a>
+                          <a href="../index.html#cat-safety" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L12 3.5V7c0 3-2.5 5-5 5.5C4.5 12 2 10 2 7V3.5L7 1z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Safety & Compliance</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../index.html" class="nav-dropdown-cta">
+                              <span>View All 21 Services</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <a href="../../new home/index.html#industries" class="sp-nav-link"><span>INDUSTRIES</span></a>
+              <a href="../../new home/index.html#contact" class="sp-nav-link"><span>CONTACT</span></a>
+          </div>
+          <div class="nav-right">
+              <a href="../../new home/index.html#contact" class="nav-cta-btn">GET A CONSULTATION</a>
+              <button class="nav-menu-btn" id="menuBtn">
+                  <div class="menu-icon"><span></span><span></span><span></span></div>
+              </button>
+          </div>
+      </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-inner">
+          <a href="../../new home/index.html" class="mobile-menu-link" data-index="00">HOME</a>
+          <a href="../../new about 4/index.html" class="mobile-menu-link" data-index="01">ABOUT</a>
+          <a href="../index.html" class="mobile-menu-link" data-index="02">SERVICES</a>
+          <a href="../../new home/index.html#industries" class="mobile-menu-link" data-index="03">INDUSTRIES</a>
+          <a href="../../new home/index.html#contact" class="mobile-menu-link" data-index="04">CONTACT</a>
+      </div>
+  </div>
+
+  <section class="sp-hero" style="--service-accent:#4A3AE8; --service-accent-bg:rgba(74,58,232,0.08); --service-accent-bg-hover:rgba(74,58,232,0.15);">
+    <div class="sp-hero-inner">
+      <div>
+        <div class="sp-breadcrumb">
+          <a href="../index.html">Home</a><span class="sep">/</span>
+          <a href="../index.html#services">Services</a><span class="sep">/</span>
+          <span class="current">TQM</span>
+        </div>
+        <div class="sp-hero-badge">Quality — 015</div>
+        <h1 class="sp-hero-title">TQM</h1>
+        <div class="sp-hero-subtitle">Total Quality Management — Excellence as a Culture</div>
+        <p class="sp-hero-desc">TQM is a holistic management philosophy focusing on continuous improvement through Six Sigma DMAIC, Kaizen events, 5S workplace organization, statistical process control, and Lean manufacturing principles. RS Consultancy helps transform quality from a department function into an organization-wide culture of excellence.</p>
+        <div class="sp-hero-actions">
+          <a href="#contact" class="sp-btn-primary"><span>Get Started</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="#deliverables" class="sp-btn-outline">View Deliverables</a>
+        </div>
+      </div>
+      <div class="sp-hero-sidebar">
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">6σ</div><div class="sp-hero-stat-label">Six Sigma Methodology</div><div class="sp-hero-stat-desc">DMAIC-based project identification and execution for measurable results.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">Lean</div><div class="sp-hero-stat-label">Manufacturing</div><div class="sp-hero-stat-desc">Value stream mapping and waste elimination across all processes.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">5S</div><div class="sp-hero-stat-label">Workplace</div><div class="sp-hero-stat-desc">Sort, Set, Shine, Standardize, Sustain for organized workplaces.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Overview</div>
+    <h2 class="sp-section-title">What is TQM?</h2>
+    <div class="sp-overview-grid">
+      <div class="sp-overview-text">
+        <p>Total Quality Management is a management approach that originated in the 1950s and has become increasingly popular. TQM describes a management approach to long-term success through customer satisfaction where all members participate in improving processes, products, services, and culture.</p>
+        <p>Key methodologies include Six Sigma (DMAIC), Kaizen continuous improvement, 5S workplace organization, Statistical Process Control, Value Stream Mapping, Lean manufacturing, Quality Circles, and Voice of Customer programs.</p>
+        <p>RS Consultancy implements TQM programs creating measurable, sustainable improvements. We don't just train tools — we help build a culture where every employee is empowered to identify waste, solve problems, and drive continuous improvement.</p>
+      </div>
+      <div class="sp-overview-sidebar">
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>Customer Focus</h4><p>Everything starts with understanding and exceeding customer expectations.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div><h4>Data-Driven Decisions</h4><p>Statistical analysis and measurement for objective decision-making.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><div><h4>Employee Empowerment</h4><p>Every person is empowered to contribute to quality improvement.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Our Approach</div>
+      <h2 class="sp-section-title">Key Features of Our Implementation</h2>
+      <div class="sp-features-grid">
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">01</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Six Sigma DMAIC Projects</h3><p class="sp-feature-desc">Define-Measure-Analyze-Improve-Control project methodology for breakthrough improvements. Project charter development, data collection, statistical analysis, root cause identification, and control plan establishment.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">02</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Kaizen Events</h3><p class="sp-feature-desc">Focused 3-5 day rapid improvement events targeting specific processes or problems. Cross-functional teams, Gemba walks, root cause analysis, solution implementation, and results verification.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">03</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">5S Workplace Organization</h3><p class="sp-feature-desc">Sort, Set in Order, Shine, Standardize, Sustain methodology for organized, efficient workplaces. 5S audits, visual management systems, and sustainment programs.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">04</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Value Stream Mapping</h3><p class="sp-feature-desc">End-to-end process visualization identifying value-adding and non-value-adding activities. Current state mapping, future state design, and implementation roadmap.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">05</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Statistical Process Control</h3><p class="sp-feature-desc">Control chart implementation, process capability analysis (Cp/Cpk), measurement system analysis (GRR), and statistical tools training.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">06</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Quality Circles and Teams</h3><p class="sp-feature-desc">Establishment of quality improvement teams, suggestion systems, cross-functional problem-solving groups, and recognition programs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark" id="deliverables">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Deliverables</div>
+      <h2 class="sp-section-title">What You Receive</h2>
+      <div class="sp-deliverables">
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>TQM Implementation Roadmap</strong> — Phased approach for organization-wide quality transformation</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Six Sigma Project Charters</strong> — Defined improvement projects with scope, goals, and team assignments</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Value Stream Maps</strong> — Current and future state maps for key processes</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>5S Implementation Guide</strong> — Step-by-step 5S deployment with audit checklists</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>SPC Control Charts</strong> — Statistical monitoring for critical process parameters</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Kaizen Event Reports</strong> — Documented improvement events with results and sustainment plans</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Quality Metrics Dashboard</strong> — KPI tracking system for quality performance</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Training Programs</strong> — Green Belt, Yellow Belt, and awareness training materials</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Benefits</div>
+    <h2 class="sp-section-title">Why This Matters for Your Business</h2>
+    <div class="sp-benefits-grid">
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Cost Reduction</h3><p class="sp-benefit-desc">Eliminate waste, reduce defects, and optimize processes for significant cost savings.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Quality Culture</h3><p class="sp-benefit-desc">Transform quality from a department function to an organization-wide mindset.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Customer Satisfaction</h3><p class="sp-benefit-desc">Consistently exceed customer expectations through systematic improvement.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Employee Engagement</h3><p class="sp-benefit-desc">Empowered employees drive innovation and take ownership of quality.</p></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Industries We Serve</div>
+      <h2 class="sp-section-title">Applicable Industries</h2>
+      <div class="sp-industries-grid">
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Manufacturing</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Automotive</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Electronics</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Healthcare</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> IT Services</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Banking</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Retail</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Logistics</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Implementation Process</div>
+      <h2 class="sp-section-title">Our Methodology</h2>
+      <div class="sp-process-steps">
+        <div class="sp-process-card"><div class="sp-process-num">01</div><h3 class="sp-process-title">Assessment</h3><p class="sp-process-desc">Current quality culture evaluation and improvement opportunity identification.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">02</div><h3 class="sp-process-title">Strategy Development</h3><p class="sp-process-desc">TQM roadmap with prioritized improvement projects and resource planning.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">03</div><h3 class="sp-process-title">Pilot Projects</h3><p class="sp-process-desc">Initial Six Sigma/Kaizen projects demonstrating methodology and delivering results.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">04</div><h3 class="sp-process-title">Organization-Wide Deployment</h3><p class="sp-process-desc">Training cascades, quality circles, and 5S implementation across all areas.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">05</div><h3 class="sp-process-title">Sustainment</h3><p class="sp-process-desc">Management review, metrics tracking, and continuous improvement culture embedding.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">FAQ</div>
+    <h2 class="sp-section-title">Frequently Asked Questions</h2>
+    <div class="sp-faq-list">
+      <div class="sp-faq-item"><div class="sp-faq-question">What is the difference between TQM and ISO 9001?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">ISO 9001 provides a certifiable management system framework. TQM is a broader philosophy encompassing continuous improvement tools and cultural transformation. Many organizations use ISO 9001 as the foundation and TQM methodologies for advanced improvement.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">How long does TQM transformation take?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">Cultural transformation is ongoing, but initial results from pilot projects are visible within 3-6 months. Organization-wide deployment typically takes 12-24 months. RS Consultancy helps you achieve quick wins while building long-term capability.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">Do we need Six Sigma Black Belts?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">Not necessarily to start. RS Consultancy provides Green Belt training for project leaders and Yellow Belt awareness for team members. Black Belt capability can be developed as your program matures.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">What ROI can we expect from TQM?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">Typical Six Sigma projects deliver 3-5x ROI. 5S implementations reduce search time by 50%, and Lean/VSM projects typically reduce lead time by 20-40%.</div></div></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Related Services</div>
+      <h2 class="sp-section-title">You May Also Be Interested In</h2>
+      <div class="sp-related-grid">
+        <a href="iso-9001.html" class="sp-related-card"><div class="sp-related-card-label">ISO</div><h3 class="sp-related-card-title">ISO 9001 QMS</h3><p class="sp-related-card-desc">Quality management system providing the foundation for TQM.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="cmmi.html" class="sp-related-card"><div class="sp-related-card-label">Quality</div><h3 class="sp-related-card-title">CMMI</h3><p class="sp-related-card-desc">Process maturity improvement for software and IT organizations.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="iso-training.html" class="sp-related-card"><div class="sp-related-card-label">Training</div><h3 class="sp-related-card-title">ISO Training</h3><p class="sp-related-card-desc">Quality management and continuous improvement training programs.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-cta" id="contact">
+    <div class="sp-cta-inner reveal">
+      <h2 class="sp-cta-title">Ready for <span>Total Quality</span>?</h2>
+      <p class="sp-cta-desc">Let RS Consultancy guide your organization through a seamless implementation. Contact us today for a free initial consultation.</p>
+      <div class="sp-cta-actions">
+        <a href="#" class="sp-btn-primary"><span>Request a Consultation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="../index.html#services" class="sp-btn-outline">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="sp-footer">
+    <div class="sp-footer-top">
+      <div><div class="sp-footer-brand-text">RS<span>.</span>Consultancy</div><p class="sp-footer-brand-desc">Your trusted partner for ISO certifications, maritime compliance, safety standards, and digital transformation.</p></div>
+      <div><div class="sp-footer-col-title">Services</div><div class="sp-footer-col-links"><a href="../index.html#cat-iso">ISO</a><a href="../index.html#cat-maritime">Maritime</a><a href="../index.html#cat-safety">Safety</a><a href="../index.html#cat-tech">Technology</a></div></div>
+      <div><div class="sp-footer-col-title">Company</div><div class="sp-footer-col-links"><a href="#">About</a><a href="#">Case Studies</a><a href="#">Careers</a></div></div>
+      <div><div class="sp-footer-col-title">Connect</div><div class="sp-footer-col-links"><a href="#">info@rsconsultancy.com</a><a href="#">+91-XXXX-XXXXXX</a></div></div>
+    </div>
+    <div class="sp-footer-bottom"><div class="sp-footer-copy">&copy; 2026 RS Consultancy. All rights reserved.</div></div>
+  </footer>
+  <button class="sp-back-to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script src="service-page.js"></script>
+</body>
+</html>

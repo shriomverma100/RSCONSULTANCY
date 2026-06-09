@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vessel Management — Ship Management Solutions | RS Consultancy</title>
+  <meta name="description" content="End-to-end vessel management consulting including ISM Code, PMS, and fleet optimization.">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="service-page.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+      <div class="preloader-inner">
+          <div style="display: flex; flex-direction: column; align-items: center;">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none" style="margin-bottom: 20px; animation: preloaderPulse 2s ease-in-out infinite;">
+                  <path d="M15 55 L40 20 L65 55" stroke="#1A1A1A" stroke-width="4" fill="none" stroke-linejoin="round"/>
+                  <path d="M28 65 L40 45 L52 65" fill="#FF4F38" />
+              </svg>
+              <div style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 6px; color: #1A1A1A; margin-bottom: 30px;">
+                  RS <span style="color: #FF4F38;">CONSULTANCY</span>
+              </div>
+          </div>
+          <div class="preloader-bar">
+              <div class="preloader-bar-fill" id="preloaderFill"></div>
+          </div>
+          <div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 500; color: #555; letter-spacing: 2px;">
+              <span class="preloader-count" id="preloaderCount" style="font-variant-numeric: tabular-nums;">0</span>%
+          </div>
+      </div>
+  </div>
+    <!-- Navigation -->
+  <nav class="sp-nav" id="navbar">
+      <div class="nav-inner">
+          <a href="../../new home/index.html" class="nav-logo">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                  <path d="M8 24 L18 10 L28 24" stroke="#1A1A1A" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+                  <path d="M13 28 L18 20 L23 28" fill="#FF4F38" />
+              </svg>
+              <span class="nav-logo-text">RS CONSULTANCY</span>
+          </a>
+          <div class="sp-nav-links">
+              <a href="../../new home/index.html" class="sp-nav-link"><span>HOME</span></a>
+              <div class="nav-item has-dropdown">
+                  <a href="../../new about 4/index.html" class="sp-nav-link"><span>ABOUT</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../../new about 4/index.html#story" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 3h4a2 2 0 012 2v7a1.5 1.5 0 00-1.5-1.5H2z" stroke="currentColor" stroke-width="1.2"/><path d="M12 3H8a2 2 0 00-2 2v7a1.5 1.5 0 011.5-1.5H12z" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Our Story</span>
+                          </a>
+                          <a href="../../new about 4/index.html#leadership" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="3" stroke="currentColor" stroke-width="1.2"/><path d="M2 13c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Leadership</span>
+                          </a>
+                          <a href="../../new about 4/index.html#values" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Core Values</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../../new about 4/index.html" class="nav-dropdown-cta">
+                              <span>View Full About Page</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <div class="nav-item has-dropdown">
+                  <a href="../index.html" class="sp-nav-link active"><span>SERVICES</span>
+                      <svg class="nav-link-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </a>
+                  <div class="nav-dropdown">
+                      <div class="nav-dropdown-inner">
+                          <a href="../index.html#cat-iso" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 4V10L7 13L1 10V4L7 1Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M5 7l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+                              <span>ISO Certifications</span>
+                          </a>
+                          <a href="../index.html#cat-maritime" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 11l1.5-1.5h9L13 11M2.5 9.5V4l2.5-2.5h4L11.5 4v5.5" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                              <span>Maritime Services</span>
+                          </a>
+                          <a href="../index.html#cat-safety" class="nav-dropdown-link">
+                              <span class="nav-dropdown-icon"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1L12 3.5V7c0 3-2.5 5-5 5.5C4.5 12 2 10 2 7V3.5L7 1z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></span>
+                              <span>Safety & Compliance</span>
+                          </a>
+                          <div class="nav-dropdown-divider"></div>
+                          <a href="../index.html" class="nav-dropdown-cta">
+                              <span>View All 21 Services</span>
+                              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+              <a href="../../new home/index.html#industries" class="sp-nav-link"><span>INDUSTRIES</span></a>
+              <a href="../../new home/index.html#contact" class="sp-nav-link"><span>CONTACT</span></a>
+          </div>
+          <div class="nav-right">
+              <a href="../../new home/index.html#contact" class="nav-cta-btn">GET A CONSULTATION</a>
+              <button class="nav-menu-btn" id="menuBtn">
+                  <div class="menu-icon"><span></span><span></span><span></span></div>
+              </button>
+          </div>
+      </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-inner">
+          <a href="../../new home/index.html" class="mobile-menu-link" data-index="00">HOME</a>
+          <a href="../../new about 4/index.html" class="mobile-menu-link" data-index="01">ABOUT</a>
+          <a href="../index.html" class="mobile-menu-link" data-index="02">SERVICES</a>
+          <a href="../../new home/index.html#industries" class="mobile-menu-link" data-index="03">INDUSTRIES</a>
+          <a href="../../new home/index.html#contact" class="mobile-menu-link" data-index="04">CONTACT</a>
+      </div>
+  </div>
+
+  <section class="sp-hero" style="--service-accent:#1A9E8F; --service-accent-bg:rgba(26,158,143,0.08); --service-accent-bg-hover:rgba(26,158,143,0.15);">
+    <div class="sp-hero-inner">
+      <div>
+        <div class="sp-breadcrumb">
+          <a href="../index.html">Home</a><span class="sep">/</span>
+          <a href="../index.html#services">Services</a><span class="sep">/</span>
+          <span class="current">Vessel Management</span>
+        </div>
+        <div class="sp-hero-badge">Maritime — 006</div>
+        <h1 class="sp-hero-title">Vessel Management</h1>
+        <div class="sp-hero-subtitle">End-to-End Ship Management Solutions</div>
+        <p class="sp-hero-desc">Comprehensive vessel management consulting covering ISM Code implementation, Safety Management System development, fleet performance optimization, planned maintenance system setup, and full regulatory compliance. RS Consultancy helps ship owners and managers build operational frameworks ensuring vessel safety, crew welfare, environmental protection, and commercial efficiency.</p>
+        <div class="sp-hero-actions">
+          <a href="#contact" class="sp-btn-primary"><span>Get Started</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="#deliverables" class="sp-btn-outline">View Deliverables</a>
+        </div>
+      </div>
+      <div class="sp-hero-sidebar">
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">200+</div><div class="sp-hero-stat-label">Vessels Served</div><div class="sp-hero-stat-desc">Fleet management consulting across tankers, bulkers, containers, and offshore.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">Zero</div><div class="sp-hero-stat-label">Detention Record</div><div class="sp-hero-stat-desc">Our clients maintain clean port state control records.</div></div>
+        <div class="sp-hero-stat-card"><div class="sp-hero-stat-value">ISM</div><div class="sp-hero-stat-label">Code Compliant</div><div class="sp-hero-stat-desc">Full ISM Code implementation with DOC and SMC support.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Overview</div>
+    <h2 class="sp-section-title">What is Vessel Management?</h2>
+    <div class="sp-overview-grid">
+      <div class="sp-overview-text">
+        <p>Vessel management encompasses all aspects of operating a commercial vessel safely, efficiently, and in compliance with international maritime regulations. This includes technical management (planned maintenance, dry docking, class surveys), crew management (manning, training, certification), safety management (ISM Code, emergency preparedness), and commercial management.</p>
+        <p>The International Safety Management (ISM) Code is the cornerstone, requiring companies to establish a Safety Management System (SMS) that ensures safe practices in ship operation, a safe working environment, safeguards against identified risks, and continuously improves safety management skills.</p>
+        <p>RS Consultancy brings decades of maritime domain expertise, having worked with ship management companies, ship owners, and flag state administrations. We help organizations build robust management systems that drive operational excellence — from reduced off-hire time to improved vetting scores.</p>
+      </div>
+      <div class="sp-overview-sidebar">
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>ISM Code Compliance</h4><p>Complete SMS development meeting all ISM Code requirements.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div><h4>Planned Maintenance</h4><p>PMS setup ensuring vessel reliability and class compliance.</p></div></div>
+        <div class="sp-overview-fact"><div class="sp-overview-fact-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><div><h4>Port State Control</h4><p>Preparation ensuring clean PSC records and minimal detentions.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Our Approach</div>
+      <h2 class="sp-section-title">Key Features of Our Implementation</h2>
+      <div class="sp-features-grid">
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">01</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Safety Management System (SMS)</h3><p class="sp-feature-desc">Complete SMS development covering company and shipboard policies, procedures for safe ship operation, environmental protection, emergency preparedness, and reporting of incidents, non-conformities, and accidents.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">02</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Planned Maintenance System (PMS)</h3><p class="sp-feature-desc">Setup and optimization of planned maintenance systems covering all critical machinery and equipment. Maintenance scheduling, spares management, dry docking planning, and class survey preparation.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">03</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Crew Management Systems</h3><p class="sp-feature-desc">Manning procedures, crew competency matrices, STCW certification tracking, onboard familiarization programs, performance appraisal systems, and crew welfare initiatives compliant with MLC 2006.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">04</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Vetting and Inspection Readiness</h3><p class="sp-feature-desc">Preparation for SIRE, CDI, TMSA, and other industry vetting inspections. Gap analysis, corrective action management, and crew coaching for inspection readiness.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">05</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Emergency Response Planning</h3><p class="sp-feature-desc">Shipboard and shore-based emergency response procedures, crisis management frameworks, emergency contact systems, and drill programs covering fire, abandon ship, collision, grounding, and pollution scenarios.</p></div>
+        <div class="sp-feature-card reveal-scale"><div class="sp-feature-num">06</div><div class="sp-feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="sp-feature-title">Performance Monitoring and KPIs</h3><p class="sp-feature-desc">Fleet performance dashboards covering safety KPIs, environmental metrics, maintenance performance, fuel efficiency, voyage optimization, and commercial utilization tracking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark" id="deliverables">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Deliverables</div>
+      <h2 class="sp-section-title">What You Receive</h2>
+      <div class="sp-deliverables">
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Safety Management System</strong> — Complete SMS documentation meeting ISM Code requirements</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Planned Maintenance System</strong> — PMS setup with maintenance schedules and spares inventory management</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Crew Management Procedures</strong> — Manning, training, certification, and welfare procedures</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Emergency Response Manual</strong> — Shipboard and shore-side emergency procedures and drill programs</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Vetting Preparation Package</strong> — SIRE/CDI/TMSA readiness assessments and gap closure</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Fleet KPI Dashboard</strong> — Performance monitoring system with safety, environmental, and commercial metrics</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>Internal Audit Program</strong> — ISM Code audit schedule, checklists, and NCR management</div></div>
+        <div class="sp-deliverable-item"><div class="sp-deliverable-check"><svg viewBox="0 0 12 12"><path d="M10 3L4.5 8.5 2 6"/></svg></div><div class="sp-deliverable-text"><strong>DOC/SMC Support</strong> — Documentation and liaison for Document of Compliance and Safety Management Certificate</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">Benefits</div>
+    <h2 class="sp-section-title">Why This Matters for Your Business</h2>
+    <div class="sp-benefits-grid">
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Vessel Safety</h3><p class="sp-benefit-desc">Systematic approach to managing safety risks ensures zero incidents and clean PSC records.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Operational Efficiency</h3><p class="sp-benefit-desc">Optimized maintenance, fuel efficiency, and voyage planning reduce costs and improve utilization.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Regulatory Compliance</h3><p class="sp-benefit-desc">Full compliance with ISM Code, SOLAS, MARPOL, MLC, and flag state requirements.</p></div>
+      <div class="sp-benefit-card"><div class="sp-benefit-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3 class="sp-benefit-title">Commercial Performance</h3><p class="sp-benefit-desc">Improved vetting scores, reduced off-hire, and enhanced charter party compliance.</p></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Industries We Serve</div>
+      <h2 class="sp-section-title">Applicable Industries</h2>
+      <div class="sp-industries-grid">
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Tanker Operations</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Bulk Carrier Management</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Container Shipping</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Offshore Support Vessels</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Passenger Vessels</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Chemical Tankers</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> LNG/LPG Carriers</div>
+        <div class="sp-industry-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg> Tug and Barge Operations</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section-dark">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label" style="color:#E8503A;">Implementation Process</div>
+      <h2 class="sp-section-title">Our Methodology</h2>
+      <div class="sp-process-steps">
+        <div class="sp-process-card"><div class="sp-process-num">01</div><h3 class="sp-process-title">Fleet Assessment</h3><p class="sp-process-desc">Review of current management systems, vessel condition, and operational performance.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">02</div><h3 class="sp-process-title">SMS Development</h3><p class="sp-process-desc">Building the Safety Management System with all required procedures and documentation.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">03</div><h3 class="sp-process-title">PMS Setup</h3><p class="sp-process-desc">Planned maintenance system configuration with maintenance schedules and inventory.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">04</div><h3 class="sp-process-title">Implementation</h3><p class="sp-process-desc">Deployment across fleet with crew training, familiarization, and operational rollout.</p></div>
+        <div class="sp-process-card"><div class="sp-process-num">05</div><h3 class="sp-process-title">DOC/SMC Support</h3><p class="sp-process-desc">Internal audits, management review, and flag state audit preparation for certification.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section reveal">
+    <div class="sp-section-label">FAQ</div>
+    <h2 class="sp-section-title">Frequently Asked Questions</h2>
+    <div class="sp-faq-list">
+      <div class="sp-faq-item"><div class="sp-faq-question">What is the ISM Code?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">The International Safety Management Code provides an international standard for the safe management and operation of ships and for pollution prevention. It requires companies to establish a SMS covering safe practices, environmental protection, and emergency preparedness.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">What is a DOC?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">A Document of Compliance is issued to the company operating the vessel, confirming its SMS meets ISM Code requirements. It is a prerequisite for vessels obtaining a Safety Management Certificate (SMC).</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">How does PMS reduce costs?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">A well-implemented PMS prevents breakdowns, extends equipment life, optimizes spares procurement, and reduces unplanned dry docking. This typically reduces maintenance costs by 15-25% and off-hire time significantly.</div></div></div>
+      <div class="sp-faq-item"><div class="sp-faq-question">What vetting inspections do you prepare for?<div class="sp-faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div><div class="sp-faq-answer"><div class="sp-faq-answer-inner">We prepare for SIRE (Ship Inspection Report Programme), CDI (Chemical Distribution Institute), TMSA (Tanker Management and Self-Assessment), and other industry-specific inspection programs.</div></div></div>
+    </div>
+  </section>
+
+  <section class="sp-section-alt">
+    <div class="sp-section-inner reveal">
+      <div class="sp-section-label">Related Services</div>
+      <h2 class="sp-section-title">You May Also Be Interested In</h2>
+      <div class="sp-related-grid">
+        <a href="mlc-isps.html" class="sp-related-card"><div class="sp-related-card-label">Maritime</div><h3 class="sp-related-card-title">MLC and ISPS</h3><p class="sp-related-card-desc">Maritime Labour Convention and security compliance for your fleet.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="doc-audit.html" class="sp-related-card"><div class="sp-related-card-label">Maritime</div><h3 class="sp-related-card-title">DOC Audit</h3><p class="sp-related-card-desc">Document of Compliance audit preparation and support.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+        <a href="iso-14001.html" class="sp-related-card"><div class="sp-related-card-label">ISO</div><h3 class="sp-related-card-title">ISO 14001 EMS</h3><p class="sp-related-card-desc">Environmental management integrated with your maritime operations.</p><span class="sp-related-card-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-cta" id="contact">
+    <div class="sp-cta-inner reveal">
+      <h2 class="sp-cta-title">Ready to <span>Optimize</span> Your Fleet?</h2>
+      <p class="sp-cta-desc">Let RS Consultancy guide your organization through a seamless implementation. Contact us today for a free initial consultation.</p>
+      <div class="sp-cta-actions">
+        <a href="#" class="sp-btn-primary"><span>Request a Consultation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="../index.html#services" class="sp-btn-outline">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="sp-footer">
+    <div class="sp-footer-top">
+      <div><div class="sp-footer-brand-text">RS<span>.</span>Consultancy</div><p class="sp-footer-brand-desc">Your trusted partner for ISO certifications, maritime compliance, safety standards, and digital transformation.</p></div>
+      <div><div class="sp-footer-col-title">Services</div><div class="sp-footer-col-links"><a href="../index.html#cat-iso">ISO</a><a href="../index.html#cat-maritime">Maritime</a><a href="../index.html#cat-safety">Safety</a><a href="../index.html#cat-tech">Technology</a></div></div>
+      <div><div class="sp-footer-col-title">Company</div><div class="sp-footer-col-links"><a href="#">About</a><a href="#">Case Studies</a><a href="#">Careers</a></div></div>
+      <div><div class="sp-footer-col-title">Connect</div><div class="sp-footer-col-links"><a href="#">info@rsconsultancy.com</a><a href="#">+91-XXXX-XXXXXX</a></div></div>
+    </div>
+    <div class="sp-footer-bottom"><div class="sp-footer-copy">&copy; 2026 RS Consultancy. All rights reserved.</div></div>
+  </footer>
+  <button class="sp-back-to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script src="service-page.js"></script>
+</body>
+</html>
